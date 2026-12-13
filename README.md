@@ -1,5 +1,7 @@
 # Receitas da Tina
 
+**Site:** https://nunopmferreira.github.io/receitas-da-tina/
+
 Static recipe site for GitHub Pages, built from the Nextcloud Cookbook folder
 (`../Recipes`, one sub-folder per recipe with a `recipe.json`).
 
