@@ -1,0 +1,3653 @@
+[
+  {
+    "slug": "aletria",
+    "name": "Aletria",
+    "category": "Sobremesas",
+    "description": "",
+    "keywords": [
+      "aletria",
+      "sobremesa",
+      "canela",
+      "sem açúcar"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 15,
+    "total": 15,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "150 gr de aletria",
+      "1 l de leite",
+      "3 gemas",
+      "1 casca de limão",
+      "1 pau de canela",
+      "4 colheres de adoçante",
+      "Canela em pó para polvilhar"
+    ],
+    "steps": [
+      "Leve o tacho ao lume com o leite, a casca de limão, o pau de canela e o adoçante.",
+      "Quando ferver, acrescente a aletria, mexa bem e deixe ferver 10 min.",
+      "Misture as gemas com 1 colher de água e deite ao preparado anterior em fio, mexendo sempre até ferver.",
+      "Retire do lume e deixe arrefecer. Polvilhe com canela."
+    ],
+    "url": "",
+    "photo": {
+      "id": 12646076,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Aletria.jpg/960px-Aletria.jpg",
+      "creator": "Joseolgon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aletria.jpg",
+      "title": "Aletria"
+    },
+    "empty": false
+  },
+  {
+    "slug": "arroz-doce",
+    "name": "Arroz doce",
+    "category": "Sobremesas",
+    "description": "Receita manuscrita. O original não diz quando juntar o açúcar, o pau de canela e a casca de limão (normalmente vão com o leite). \"2 gemas\" está anotado a lápis.",
+    "keywords": [
+      "arroz doce",
+      "sobremesa",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 litro de leite",
+      "0,5 l de água",
+      "1 pau de canela",
+      "1 casca de limão",
+      "100 gr de manteiga",
+      "200 gr de arroz",
+      "9 colheres de sopa de açúcar",
+      "2 gemas",
+      "Um pouco de sal"
+    ],
+    "steps": [
+      "Leve ao lume um tacho com a água e um pouco de sal.",
+      "Quando a água ferver e a manteiga estiver derretida, deite o arroz e deixe ferver até o arroz ficar cozido (cerca de 5 minutos).",
+      "Deite o leite fervido.",
+      "Junte as gemas, com cuidado, ao arroz."
+    ],
+    "url": "",
+    "photo": {
+      "id": 85999125,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arroz_doce%2C_Paran%C3%A1.jpg",
+      "creator": "Simplus Menegati",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Arroz_doce,_Paran%C3%A1.jpg",
+      "title": "Arroz doce, Paraná"
+    },
+    "empty": false
+  },
+  {
+    "slug": "biscoitos-de-amendoa",
+    "name": "Biscoitos de amêndoa",
+    "category": "Bolinhos e biscoitos",
+    "description": "A preparação na fotografia termina aqui (moldar, decorar e cozer não aparecem). Dose dupla anotada à mão: 500 g de açúcar, 2 colheres de canela, 600 g de amêndoa, 200 g de margarina, 690 g de farinha.",
+    "keywords": [
+      "biscoitos",
+      "amêndoa",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Massa",
+      "3 ovos (tamanho M)",
+      "250 g de açúcar",
+      "1 colher de sopa de canela",
+      "300 g de amêndoa moída fina",
+      "100 g de margarina derretida",
+      "345 g de farinha de trigo tipo 65",
+      "## Decoração",
+      "Amêndoas inteiras (uma por cada biscoito)",
+      "2 gemas de ovo",
+      "Margarina e farinha para barrar e polvilhar o tabuleiro"
+    ],
+    "steps": [
+      "Bater muito bem os ovos com o açúcar.",
+      "Adicionar a canela e a amêndoa moída e mexer tudo muito bem.",
+      "Adicionar a margarina derretida, mexer de novo e por fim adicionar a farinha, mexendo tudo muito bem.",
+      "Se usar ovos tamanho L, por exemplo, é possível que tenha de adicionar um pouco mais de farinha. A massa deve ficar com uma consistência espessa, boa para conseguir moldar bolas."
+    ],
+    "url": "",
+    "photo": {
+      "id": 40759319,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Almond_Biscuit_Bakery.JPG/960px-Almond_Biscuit_Bakery.JPG",
+      "creator": "Triv.rao",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Almond_Biscuit_Bakery.JPG",
+      "title": "Almond Biscuit Bakery"
+    },
+    "empty": false
+  },
+  {
+    "slug": "biscoitos-de-amendoa-e-mel",
+    "name": "Biscoitos de amêndoa e mel",
+    "category": "Bolinhos e biscoitos",
+    "description": "Página sem título nem preparação: só a lista de ingredientes e uma foto de biscoitos recortados (natalícios).",
+    "keywords": [
+      "biscoitos",
+      "amêndoa",
+      "mel"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 1/2 chávenas de amêndoa moída",
+      "5 colheres de sopa de mel",
+      "1 colher de sopa de óleo de amendoim",
+      "1/2 colher de café de fermento",
+      "1/2 colher de sal",
+      "1 colher de chá de canela (opcional)"
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 1474720,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Christmas_Cookies_Plateful.JPG/960px-Christmas_Cookies_Plateful.JPG",
+      "creator": "Fagles",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Christmas_Cookies_Plateful.JPG",
+      "title": "Christmas Cookies Plateful"
+    },
+    "empty": false
+  },
+  {
+    "slug": "biscoitos-familiares",
+    "name": "Biscoitos familiares",
+    "category": "Bolinhos e biscoitos",
+    "description": "Meia dose anotada à mão: 1 ovo, 100 g de açúcar, 250 g de farinha, 100 g de manteiga.",
+    "keywords": [
+      "biscoitos",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Máquina de biscoitos (discos)"
+    ],
+    "ingredients": [
+      "2 ovos",
+      "200 gr de açúcar",
+      "500 gr de farinha",
+      "200 gr de manteiga",
+      "Raspa de limão"
+    ],
+    "steps": [
+      "Mistura-se o açúcar com a manteiga, juntam-se os ovos, 1 de cada vez, e também a farinha e a raspa de limão.",
+      "Coloca-se esta massa na máquina dos discos ou fazem-se bolinhos à mão."
+    ],
+    "url": "",
+    "photo": {
+      "id": 113517295,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kekse_--_2021_--_9362.jpg/960px-Kekse_--_2021_--_9362.jpg",
+      "creator": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kekse_--_2021_--_9362.jpg",
+      "title": "Kekse -- 2021 -- 9362"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bola-de-carne-lurdes",
+    "name": "Bola de carne (Lurdes)",
+    "category": "Salgados",
+    "description": "Receita da Lurdes. Os ingredientes do recheio vêm da preparação.",
+    "keywords": [
+      "bola",
+      "pão",
+      "fiambre",
+      "carne"
+    ],
+    "yield": 1,
+    "prep": 30,
+    "cook": 0,
+    "total": 30,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "300 gr de farinha",
+      "20 gr de fermento de padeiro",
+      "10 colheres de sopa de leite",
+      "1 colher de chá de açúcar",
+      "60 gr de manteiga",
+      "2 ovos inteiros",
+      "Sal q.b.",
+      "## Recheio",
+      "Manteiga",
+      "Fiambre ou carne",
+      "1 gema para pincelar"
+    ],
+    "steps": [
+      "Misturam-se todos os ingredientes muito bem (o fermento desfaz-se num pouco de leite morno).",
+      "Faz-se uma bola, que se põe a fermentar meia hora num alguidar coberto.",
+      "Depois estende-se a massa com um rolo e põem-se bocadinhos de manteiga e fiambre ou carne.",
+      "Enrola-se e pincela-se com uma gema de ovo.",
+      "Vai ao forno."
+    ],
+    "url": "",
+    "photo": {
+      "id": 51805554,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Zacual009.jpg/960px-Zacual009.jpg",
+      "creator": "AlejandroLinaresGarcia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zacual009.jpg",
+      "title": "Zacual009"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolachas-de-laranja-bimby",
+    "name": "Bolachas de laranja (Bimby)",
+    "category": "Bolinhos e biscoitos",
+    "description": "No original o título foi corrigido à mão para \"Bolinhos de laranja\".",
+    "keywords": [
+      "bolachas",
+      "laranja",
+      "bimby"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Bimby",
+      "Máquina de biscoitos"
+    ],
+    "ingredients": [
+      "300 g de farinha",
+      "75 g de açúcar",
+      "100 g de manteiga",
+      "Casca de 1 laranja",
+      "2 gemas",
+      "1 pitada de sal"
+    ],
+    "steps": [
+      "Na Bimby, colocar a casca da laranja com o açúcar e ralar.",
+      "Adicionar os restantes ingredientes e mexer até ficar uma bola.",
+      "Moldar as bolachas com a máquina de biscoitos (dispara-biscoitos) e levar ao forno."
+    ],
+    "url": "",
+    "photo": {
+      "id": 4543391,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Spritzgeb%C3%A4ck.jpg",
+      "creator": "Lothar Wilhelm",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spritzgeb%C3%A4ck.jpg",
+      "title": "Spritzgebäck"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolachinhas-de-amendoa-e-limao",
+    "name": "Bolachinhas de amêndoa e limão",
+    "category": "Bolinhos e biscoitos",
+    "description": "O primeiro algarismo das quantidades de açúcar e manteiga está rasgado; 200 g é a leitura mais provável.",
+    "keywords": [
+      "bolachas",
+      "amêndoa",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 12,
+    "total": 12,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "500 g de farinha",
+      "3 gemas",
+      "200 g de açúcar",
+      "200 g de manteiga",
+      "Raspa de 1 limão",
+      "1 dl de natas",
+      "1 colher de sobremesa de fermento",
+      "50 g de amêndoa moída",
+      "100 g de amêndoa laminada"
+    ],
+    "steps": [
+      "Numa bancada, coloque a manteiga amolecida, o açúcar, a raspa do limão e as gemas. Misture bem e junte as natas.",
+      "Continue a mexer e por fim adicione a farinha, o fermento e as amêndoas.",
+      "Misture tudo muito bem, até a massa ter uma consistência que lhe permita moldar bolinhas.",
+      "Coloque as bolinhas num tabuleiro do forno e pressione com um garfo em cima da massa.",
+      "Leve ao forno a 200° cerca de 10/12 minutos. Não deixe cozer demasiado."
+    ],
+    "url": "",
+    "photo": {
+      "id": 35780802,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vegan_Lemon_Cornmeal_Cookies_%287057274851%29.jpg/960px-Vegan_Lemon_Cornmeal_Cookies_%287057274851%29.jpg",
+      "creator": "tomatoes and friends",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegan_Lemon_Cornmeal_Cookies_(7057274851).jpg",
+      "title": "Vegan Lemon Cornmeal Cookies (7057274851)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolinhos-de-amendoa",
+    "name": "Bolinhos de amêndoa",
+    "category": "Bolinhos e biscoitos",
+    "description": "Anotações à mão com dose dupla (200 g açúcar, 200 g amêndoa, 300 g farinha, 2 colheres de canela) e tripla (300 g açúcar, 300 g amêndoa, 180 g manteiga, 3 ovos, 450 g farinha).",
+    "keywords": [
+      "bolinhos",
+      "amêndoa",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "100 gr de açúcar em pó",
+      "100 gr de amêndoa moída",
+      "60 gr de manteiga",
+      "1 ovo",
+      "150 gr de farinha",
+      "1 colher de sopa rasa de canela em pó",
+      "1 gema para pincelar por cima",
+      "Amêndoas para decorar"
+    ],
+    "steps": [
+      "Aquecer o forno a 180°.",
+      "Juntar o açúcar e a amêndoa moída e misturar bem com a batedeira eléctrica.",
+      "Adicionar aos poucos a manteiga em pedacinhos pequenos (a massa parece que começa a criar muitos grumos, mas é mesmo assim) e o ovo.",
+      "Bater bem, juntar a farinha e a canela e continuar a bater até ficar um preparado homogéneo.",
+      "Pincelar com uma gema de ovo."
+    ],
+    "url": "",
+    "photo": {
+      "id": 2469750,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Macau_Koi_Kei_Bakery_Almond_Biscuits_2.JPG",
+      "creator": "No machine-readable author provided. Mo707 assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Macau_Koi_Kei_Bakery_Almond_Biscuits_2.JPG",
+      "title": "Macau Koi Kei Bakery Almond Biscuits 2"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolinhos-de-amendoa-com-sultanas",
+    "name": "Bolinhos de amêndoa com sultanas",
+    "category": "Bolinhos e biscoitos",
+    "description": "Rende aproximadamente 14 biscoitos. A margem direita está cortada na fotografia; algumas palavras foram reconstruídas. Dose dupla anotada à mão: 500 g amêndoa, 300 g açúcar, 4 ovos, 6 colheres de sultanas.",
+    "keywords": [
+      "bolinhos",
+      "amêndoa",
+      "sultanas"
+    ],
+    "yield": 14,
+    "prep": 0,
+    "cook": 10,
+    "total": 10,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "250 gr de amêndoa com pele",
+      "150 gr de açúcar",
+      "2 ovos",
+      "3 colheres de sopa de sultanas brancas"
+    ],
+    "steps": [
+      "Triture a amêndoa e misture-a com o açúcar. Adicione os ovos. Incorpore com uma colher até estar bem ligado.",
+      "Junte as sultanas e envolva para que fiquem bem distribuídas pela massa.",
+      "No tabuleiro do forno coloque uma folha de papel vegetal. Com uma colher de sopa retire uma porção de massa e faça uma pequena bola. Mesmo que não fique perfeita não faz mal: quando começar a cozer, a massa irá espalmar e adquire a forma de uma bolacha.",
+      "Deixe espaço suficiente entre cada bolinho para não se tocarem.",
+      "Leve a cozer a 180º durante 8 minutos na parte mais alta do forno (a 3/4 de altura).",
+      "Depois mude o tabuleiro de altura e ligue só o grill (se tiver); deixe mais 2 minutos, sempre a vigiar, para que não passem de dourados a queimados!",
+      "Retire o tabuleiro do forno e só depois de frios descole-os do papel vegetal."
+    ],
+    "url": "",
+    "photo": {
+      "id": 142518356,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Oatmeal_Raisin_cookie.jpg/960px-Oatmeal_Raisin_cookie.jpg",
+      "creator": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oatmeal_Raisin_cookie.jpg",
+      "title": "Oatmeal Raisin cookie"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolinhos-de-azeite-raspa-de-limao-e-erva-doce",
+    "name": "Bolinhos de azeite, raspa de limão e erva-doce",
+    "category": "Bolinhos e biscoitos",
+    "description": "\"4 ovos\" está corrigido à mão no original; a preparação fala em gemas.",
+    "keywords": [
+      "bolinhos",
+      "azeite",
+      "limão",
+      "erva-doce",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 20,
+    "total": 20,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 chávenas de açúcar",
+      "4 ovos",
+      "1 chávena de azeite",
+      "1 kg de farinha de trigo (aproximadamente)",
+      "1 colher de chá de fermento em pó",
+      "1 colher de sobremesa de canela",
+      "1 colher de sobremesa de erva-doce",
+      "Raspa da casca de 1 limão",
+      "1 gema para pincelar"
+    ],
+    "steps": [
+      "Comece por misturar bem o açúcar e as gemas.",
+      "Adicione a farinha, o fermento e o azeite alternadamente às gemas com o açúcar. Mexa bem.",
+      "Junte a raspa de limão, a canela e a erva-doce. Bata tudo muito bem até a massa ficar homogénea. Se achar que a massa ainda se encontra muito colada às mãos, acrescente um pouco mais de farinha.",
+      "Faça pequenas bolinhas, coloque num tabuleiro untado e polvilhado com farinha e pincele com gema de ovo.",
+      "Leve ao forno pré-aquecido a 180 °C, até estarem coradinhos (aproximadamente 20 minutos)."
+    ],
+    "url": "",
+    "photo": {
+      "id": 10324987,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Anise_cookies_with_coloured_sugar.jpg/960px-Anise_cookies_with_coloured_sugar.jpg",
+      "creator": "Wendy Piersall",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anise_cookies_with_coloured_sugar.jpg",
+      "title": "Anise cookies with coloured sugar"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolinhos-de-coco-com-chocolate",
+    "name": "Bolinhos de coco com chocolate",
+    "category": "Bolinhos e biscoitos",
+    "description": "A chávena utilizada tem a capacidade de 200 ml. Nota manuscrita ao lado: \"2 colheres, 5 ovos\".",
+    "keywords": [
+      "bolinhos",
+      "coco",
+      "chocolate"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 10,
+    "total": 10,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 ovos médios",
+      "1 chávena de açúcar (chávena de 200 ml)",
+      "200 gr de coco ralado",
+      "1 colher de sopa de chocolate em pó",
+      "Chocolate granulado q.b."
+    ],
+    "steps": [
+      "Bater os ovos muito bem com o açúcar.",
+      "Adicionar o coco ralado e o chocolate em pó, mexendo muito bem.",
+      "Moldar pequenos bolinhos e colocar em forminhas de papel, decorando o topo dos bolinhos com chocolate granulado.",
+      "Levar ao forno, pré-aquecido a 200°, durante 10 minutos."
+    ],
+    "url": "",
+    "photo": {
+      "id": 163530971,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/A_plate_of_coconut_and_chocolate_coconut_macaroons_served_on_Passover.jpg/960px-A_plate_of_coconut_and_chocolate_coconut_macaroons_served_on_Passover.jpg",
+      "creator": "Gatorfan252525",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_plate_of_coconut_and_chocolate_coconut_macaroons_served_on_Passover.jpg",
+      "title": "A plate of coconut and chocolate coconut macaroons served on Passover"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolinhos-de-laranja",
+    "name": "Bolinhos de laranja",
+    "category": "Bolinhos e biscoitos",
+    "description": "",
+    "keywords": [
+      "bolinhos",
+      "laranja"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 15,
+    "total": 15,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 ovos",
+      "125 g de açúcar",
+      "Raspa de uma laranja",
+      "Sumo de uma laranja",
+      "100 g de farinha",
+      "1 colher de chá de fermento",
+      "100 g de manteiga derretida",
+      "Açúcar para polvilhar"
+    ],
+    "steps": [
+      "Bater muito bem todos os ingredientes.",
+      "Verter esta massa em forminhas untadas com manteiga, sem encher muito.",
+      "Levar ao forno pré-aquecido a 180 °C e deixar cozer durante 13 minutos.",
+      "Depois abrir o forno e polvilhar com açúcar.",
+      "Fechar novamente o forno e desligar. Retirar os bolinhos passados 2 minutos."
+    ],
+    "url": "",
+    "photo": {
+      "id": 34995219,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Chocolate_orange_muffins_%284964533960%29.jpg/960px-Chocolate_orange_muffins_%284964533960%29.jpg",
+      "creator": "Leszek Leszczynski",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chocolate_orange_muffins_(4964533960).jpg",
+      "title": "Chocolate orange muffins (4964533960)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolinhos-secos-saozita",
+    "name": "Bolinhos secos (Saozita)",
+    "category": "Bolinhos e biscoitos",
+    "description": "Receita da Saozita. O original só tem este passo (não indica forma nem tempo de forno).",
+    "keywords": [
+      "bolinhos",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 kg de farinha",
+      "1 colher de fermento",
+      "6 ovos",
+      "400 gr de açúcar",
+      "1 chávena de leite",
+      "1 chávena de azeite",
+      "1 pitada de sal",
+      "Raspa e sumo de 2 limões"
+    ],
+    "steps": [
+      "Amassar tudo e pôr a fermentar."
+    ],
+    "url": "",
+    "photo": {
+      "id": 128082779,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lemon_Tea_and_Biscuit.jpg/960px-Lemon_Tea_and_Biscuit.jpg",
+      "creator": "Lim Natee",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lemon_Tea_and_Biscuit.jpg",
+      "title": "Lemon Tea and Biscuit"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-da-bolacha",
+    "name": "Bolo da bolacha",
+    "category": "Bolos",
+    "description": "Nota manuscrita no topo (nome, talvez \"Laura Costa\"). A fotografia só mostra os 3 primeiros passos; o resto da preparação não é visível.",
+    "keywords": [
+      "bolo",
+      "bolacha maria",
+      "café"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 embalagem de bolacha maria (200 g)",
+      "3 gemas",
+      "150 g de manteiga",
+      "200 g de açúcar",
+      "1 caneca de café forte",
+      "Bolacha maria ralada"
+    ],
+    "steps": [
+      "Comece por bater muito bem a manteiga com o açúcar.",
+      "Adicione uma gema de cada vez e vá batendo até obter uma mistura cremosa.",
+      "Molhe as bolachas no café."
+    ],
+    "url": "",
+    "photo": {
+      "id": 122685587,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Bolo_de_bolacha.jpg",
+      "creator": "Eu Amo Portugal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bolo_de_bolacha.jpg",
+      "title": "Bolo de bolacha"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-agriao",
+    "name": "Bolo de agrião",
+    "category": "Bolos",
+    "description": "O fim da primeira linha da preparação está cortado na fotografia.",
+    "keywords": [
+      "bolo",
+      "agrião"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 chávenas de farinha de trigo com fermento",
+      "1 chávena (chá) de óleo",
+      "2 chávenas de açúcar",
+      "1 molho pequeno de agrião lavado (aproveitam-se só as folhas)",
+      "1 pitada de sal",
+      "3 ovos inteiros"
+    ],
+    "steps": [
+      "Colocar no liquidificador, ou triturar com a varinha mágica, o açúcar, os ovos, o óleo e os agriões.",
+      "Juntar a mistura com a farinha e mexer com uma colher de pau, até misturar tudo.",
+      "Levar ao forno numa forma de buraco untada com manteiga e polvilhada.",
+      "Deixar cozer a 180º até o bolo se apresentar cozido.",
+      "Desenformar depois de arrefecer."
+    ],
+    "url": "",
+    "photo": {
+      "id": 151215523,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Making_matcha_sponge_cake_at_home_04.jpg/960px-Making_matcha_sponge_cake_at_home_04.jpg",
+      "creator": "Peacearth",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Making_matcha_sponge_cake_at_home_04.jpg",
+      "title": "Making matcha sponge cake at home 04"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-amendoa-com-natas",
+    "name": "Bolo de amêndoa com natas",
+    "category": "Bolos",
+    "description": "Nota: pode-se adicionar outros frutos secos.",
+    "keywords": [
+      "bolo",
+      "amêndoa",
+      "natas"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "6 ovos",
+      "2 chávenas de açúcar",
+      "2 chávenas de farinha",
+      "1 pacote de natas",
+      "Fermento",
+      "Amêndoa moída (não totalmente)"
+    ],
+    "steps": [
+      "Misturar todos os ingredientes conforme a ordem acima referida.",
+      "Levar ao forno."
+    ],
+    "url": "",
+    "photo": {
+      "id": 179162065,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Almond_cake_at_a_sittning.jpg/960px-Almond_cake_at_a_sittning.jpg",
+      "creator": "JIP",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Almond_cake_at_a_sittning.jpg",
+      "title": "Almond cake at a sittning"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-amendoa-dr-emilia",
+    "name": "Bolo de amêndoa (Dr.ª Emília)",
+    "category": "Bolos",
+    "description": "Receita da Dr.ª Emília. Nota: pode-se usar noz em vez de amêndoa.",
+    "keywords": [
+      "bolo",
+      "amêndoa",
+      "chantilly"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "250 gr de amêndoa com casca (passada na 1,2,3)",
+      "250 gr de açúcar",
+      "6 gemas",
+      "2 colheres de sopa de farinha",
+      "6 claras em castelo",
+      "Chantilly para rechear e cobrir"
+    ],
+    "steps": [
+      "Bater as gemas com o açúcar, juntar a amêndoa, depois a farinha e por fim as claras em castelo.",
+      "Rechear e cobrir o bolo com chantilly."
+    ],
+    "url": "",
+    "photo": {
+      "id": 109113657,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Almond_cake_%28578319569%29.jpg/960px-Almond_cake_%28578319569%29.jpg",
+      "creator": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Almond_cake_(578319569).jpg",
+      "title": "Almond cake (578319569)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-ananas-caramelizado",
+    "name": "Bolo de ananás caramelizado",
+    "category": "Bolos",
+    "description": "",
+    "keywords": [
+      "bolo",
+      "ananás",
+      "caramelo"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Caramelo",
+      "250 gr de açúcar",
+      "1 dl de água",
+      "## Bolo",
+      "1 lata de ananás",
+      "200 gr de açúcar",
+      "150 gr de margarina",
+      "4 ovos",
+      "1 colher de sopa de fermento",
+      "1,5 dl de leite",
+      "250 gr de farinha"
+    ],
+    "steps": [
+      "Prepara-se primeiro a forma, caramelizando-a (açúcar com a água) e forrando-a com o ananás.",
+      "Mistura-se o açúcar com a manteiga.",
+      "Juntam-se as gemas e o leite.",
+      "Por fim, a farinha com fermento alternada com as claras.",
+      "Vai ao forno."
+    ],
+    "url": "",
+    "photo": {
+      "id": 129729593,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Eric%27s_Pineapple_Upside-Down_Cake_%2820373016682%29.jpg/960px-Eric%27s_Pineapple_Upside-Down_Cake_%2820373016682%29.jpg",
+      "creator": "Under the same moon...",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eric%27s_Pineapple_Upside-Down_Cake_(20373016682).jpg",
+      "title": "Eric's Pineapple Upside-Down Cake (20373016682)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-ananas-com-chocolate-e-cerejas",
+    "name": "Bolo de ananás com chocolate e cerejas",
+    "category": "Bolos",
+    "description": "Folha rasgada junto aos furos: algumas palavras do início das linhas foram reconstruídas.",
+    "keywords": [
+      "bolo",
+      "ananás",
+      "chocolate"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 30,
+    "total": 30,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "4 ovos",
+      "2 chávenas de açúcar",
+      "2 chávenas de farinha",
+      "1 colher de chá de fermento em pó",
+      "Meia colher de café de sal fino",
+      "1 lata de rodelas de ananás em calda",
+      "1/2 chávena da calda do ananás da lata",
+      "Meia chávena de óleo",
+      "Cerejas cristalizadas",
+      "3 colheres de sopa de chocolate em pó"
+    ],
+    "steps": [
+      "Pré-aqueça o forno a 180°.",
+      "Bata os ovos com o açúcar. Junte a farinha e o óleo, o sal, bata tudo com a batedeira de forma a obter uma massa cheia de bolinhas de ar, leve e fofa.",
+      "Junte a calda de ananás. Bata novamente. Separe a massa em duas partes, numa das partes adicione o chocolate em pó.",
+      "Unte uma forma com bastante margarina e polvilhe com farinha.",
+      "Coloque as rodelas de ananás no fundo, cobrindo o fundo, e ponha uma cereja no centro de cada rodela.",
+      "Deite a mistura por cima das rodelas de ananás, alternando as massas.",
+      "Leve ao forno a 180° durante 30 minutos. Passado este tempo faça o teste do palito para ver se o bolo está bem cozido: espete-o no bolo, retire-o e, se não trouxer bolo agarrado, está pronto!",
+      "Desenforme depois de frio."
+    ],
+    "url": "",
+    "photo": {
+      "id": 110121868,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pineapple_Upside-Down_Cake_%288442873817%29.jpg/960px-Pineapple_Upside-Down_Cake_%288442873817%29.jpg",
+      "creator": "Neil Conway from Oakland, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pineapple_Upside-Down_Cake_(8442873817).jpg",
+      "title": "Pineapple Upside-Down Cake (8442873817)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-bolacha-com-amendoa",
+    "name": "Bolo de bolacha com amêndoa",
+    "category": "Bolos",
+    "description": "",
+    "keywords": [
+      "bolo",
+      "bolacha maria",
+      "café",
+      "amêndoa"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "250 gr de bolacha maria",
+      "125 gr de margarina",
+      "150 gr de açúcar",
+      "3 gemas",
+      "1 clara",
+      "Café forte",
+      "50 gr de amêndoa"
+    ],
+    "steps": [
+      "Bata a margarina com o açúcar até obter uma mistura esbranquiçada e homogénea.",
+      "Junte as 3 gemas. Bata as claras em castelo e incorpore.",
+      "Mergulhe muito rapidamente as bolachas em café morno e disponha em camadas num prato. Cubra com o creme.",
+      "Repita as camadas de bolacha e de creme até obter o tamanho desejado.",
+      "Decore com amêndoa torrada."
+    ],
+    "url": "",
+    "photo": {
+      "id": 67904733,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mango_float%2C_a_Filipino_icebox_cake_version_of_Crema_de_Fruta_02.jpg/960px-Mango_float%2C_a_Filipino_icebox_cake_version_of_Crema_de_Fruta_02.jpg",
+      "creator": "Obsidian Soul",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mango_float,_a_Filipino_icebox_cake_version_of_Crema_de_Fruta_02.jpg",
+      "title": "Mango float, a Filipino icebox cake version of Crema de Fruta 02"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-bolacha-com-chocolate-marco-mosta",
+    "name": "Bolo de bolacha com chocolate (Marco Mosta)",
+    "category": "Bolos",
+    "description": "Receita creditada a \"MARCO MOSTA\" (impresso). Semelhante ao Bolo da bolacha já transcrito, mas esta versão leva creme de chocolate (brigadeiro). Os grupos de ingredientes seguem o texto impresso; \"Montagem\" é um título acrescentado.",
+    "keywords": [
+      "bolo",
+      "bolacha",
+      "bolacha maria",
+      "chocolate",
+      "brigadeiro",
+      "café",
+      "manteiga"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Creme de manteiga",
+      "150 g de manteiga sem sal",
+      "200 g de açúcar",
+      "3 gemas",
+      "## Creme de chocolate (brigadeiro)",
+      "1 lata de leite condensado",
+      "2 colheres de sopa de manteiga",
+      "6 colheres de sopa de chocolate em pó",
+      "## Montagem",
+      "400 g de bolacha Maria (2 pacotes)",
+      "1 chávena de café forte",
+      "Bolacha Maria para ralar (decoração)"
+    ],
+    "steps": [
+      "Bata o açúcar e a manteiga até obter mistura homogénea e cremosa.",
+      "Adicione as gemas uma a uma.",
+      "Se gostar do sabor a café, adicione uma colher de café.",
+      "Para os brigadeiros, leve ao lume o leite condensado, a manteiga e o chocolate e mexa constantemente até começar a ferver.",
+      "Retire do lume e deixe arrefecer um pouco antes de começar a \"montar\" o bolo.",
+      "Faça camadas com bolachas molhadas em café e barre com o creme de manteiga.",
+      "Depois coloque novamente as bolachas, uma camada de brigadeiro de chocolate, bolachas barradas com creme de manteiga, e repita o processo até terminar.",
+      "Decore com raspas de chocolate ou bolacha triturada por cima."
+    ],
+    "url": "",
+    "photo": {
+      "id": 128100604,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Biscuit_Chocolate_Cake_Recipe_An_Eggless_No-Bake_Cake.jpg/960px-Biscuit_Chocolate_Cake_Recipe_An_Eggless_No-Bake_Cake.jpg",
+      "creator": "Sonia Goyal Jaipur",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Biscuit_Chocolate_Cake_Recipe_An_Eggless_No-Bake_Cake.jpg",
+      "title": "Biscuit Chocolate Cake Recipe An Eggless No-Bake Cake"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-cenoura-delmina",
+    "name": "Bolo de cenoura (Delmina)",
+    "category": "Bolos",
+    "description": "Nome \"Delmina\" escrito à mão (várias vezes) junto ao título. Chocolate em pó e manteiga e farinha para a forma acrescentados aos ingredientes a partir do modo de preparação (sem quantidade para o chocolate). O anel do dossier tapa parte de \"2 chav. de farinha\", \"Raspa\" e \"e farinha\". Não indica tempo de cozedura.",
+    "keywords": [
+      "bolo",
+      "cenoura",
+      "chocolate"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Forma de buraco"
+    ],
+    "ingredients": [
+      "4 ovos",
+      "2 chávenas de açúcar",
+      "2 chávenas de farinha",
+      "2 chávenas de cenoura ou 3 cenouras grandes raladas",
+      "1 chávena mal cheia de óleo",
+      "1 colher de chá de fermento em pó",
+      "Raspa de 3 cenouras grandes",
+      "Chocolate em pó",
+      "Manteiga e farinha para a forma"
+    ],
+    "steps": [
+      "Junta-se o açúcar com os ovos, de seguida a farinha e a cenoura.",
+      "Depois o óleo, o fermento e os restantes ingredientes.",
+      "Tira-se um pouco de massa e mistura-se chocolate em pó. Junta-se tudo.",
+      "Polvilha-se uma forma de buraco com manteiga e farinha.",
+      "Coze-se em lume branco."
+    ],
+    "url": "",
+    "photo": {
+      "id": 157110806,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Carrot_cake_slice_and_latte_-_Saltmarsh_Farmhouse_%26_Cafe_2024-12-19.jpg/960px-Carrot_cake_slice_and_latte_-_Saltmarsh_Farmhouse_%26_Cafe_2024-12-19.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrot_cake_slice_and_latte_-_Saltmarsh_Farmhouse_%26_Cafe_2024-12-19.jpg",
+      "title": "Carrot cake slice and latte - Saltmarsh Farmhouse & Cafe 2024-12-19"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-cenoura-mira",
+    "name": "Bolo de cenoura (Mira)",
+    "category": "Bolos",
+    "description": "Sumo de meia laranja e manteiga e farinha para a forma acrescentados aos ingredientes a partir do modo de preparação. Não indica tempo de cozedura.",
+    "keywords": [
+      "bolo",
+      "cenoura",
+      "nozes",
+      "laranja",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Forma de buraco"
+    ],
+    "ingredients": [
+      "5 ovos",
+      "2 chávenas de açúcar",
+      "2 chávenas de farinha",
+      "2 chávenas de cenoura",
+      "1 chávena mal cheia de óleo",
+      "1 colher de chá de fermento em pó",
+      "Nozes a gosto (q.b.)",
+      "Raspa de 1 laranja",
+      "Canela a gosto",
+      "Sumo de meia laranja",
+      "Manteiga e farinha para a forma"
+    ],
+    "steps": [
+      "Junta-se o açúcar com os ovos, de seguida a farinha e a cenoura.",
+      "Depois o óleo, o fermento e os restantes ingredientes mais o sumo de meia laranja.",
+      "Polvilha-se uma forma de buraco com manteiga e farinha.",
+      "Coze-se em lume branco."
+    ],
+    "url": "",
+    "photo": {
+      "id": 63588,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Choklit_carrot_cake-scubadive67.jpg/960px-Choklit_carrot_cake-scubadive67.jpg",
+      "creator": "",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Choklit_carrot_cake-scubadive67.jpg",
+      "title": "Choklit carrot cake-scubadive67"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-chocolate",
+    "name": "Bolo de chocolate",
+    "category": "Bolos",
+    "description": "O original não descreve como preparar o recheio nem o tempo de forno.",
+    "keywords": [
+      "bolo",
+      "chocolate"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Bolo",
+      "6 ovos",
+      "75 g de chocolate",
+      "300 gr de açúcar",
+      "250 gr de farinha",
+      "3 colheres de fermento",
+      "1 dl de água quente com 75 g de chocolate",
+      "1 dl de óleo",
+      "1 colher de café de sal fino",
+      "## Recheio",
+      "4 colheres de sopa de chocolate",
+      "4 colheres de sopa de açúcar",
+      "8 colheres de sopa de leite",
+      "1 colher de sopa de manteiga"
+    ],
+    "steps": [
+      "Batem-se as claras em castelo.",
+      "Mistura-se tudo e junta-se por fim as claras em castelo.",
+      "Coloca-se o recheio por cima."
+    ],
+    "url": "",
+    "photo": {
+      "id": 104101424,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg/960px-Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
+      "creator": "Daria Yakovleva Minor edits made by Subsidiary account",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg",
+      "title": "Piece of chocolate cake on a white plate decorated with chocolate sauce"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-frutas-d-irene",
+    "name": "Bolo de frutas (D. Irene)",
+    "category": "Bolos",
+    "description": "Receita de D. Irene. Notas manuscritas para uma dose maior (uma vez e meia): + 3 ovos (= 9 ovos); açúcar + 0,250 g (= 750 g); farinha + 0,250 (= 750); + 1 colher de canela; fermento + 0,5; leite com um traço (~); manteiga + 1 colher. Não indica forno nem tempo.",
+    "keywords": [
+      "bolo",
+      "frutas",
+      "frutos secos",
+      "nozes",
+      "amêndoas",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "6 ovos",
+      "0,5 kg de açúcar",
+      "0,5 kg de farinha",
+      "2 colheres de canela",
+      "1 colher de fermento",
+      "1 dl de leite",
+      "2 colheres de manteiga derretida",
+      "Frutas secas (nozes, amêndoas, etc.)"
+    ],
+    "steps": [
+      "Misturar tudo e por fim juntar as frutas partidas aos bocadinhos."
+    ],
+    "url": "",
+    "photo": {
+      "id": 121641660,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Homemade_Chocolates%2C_muffins_and_fruit_cake_01.jpg/960px-Homemade_Chocolates%2C_muffins_and_fruit_cake_01.jpg",
+      "creator": "Indrajit Das",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_Chocolates,_muffins_and_fruit_cake_01.jpg",
+      "title": "Homemade Chocolates, muffins and fruit cake 01"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-iogurte",
+    "name": "Bolo de iogurte",
+    "category": "Bolos",
+    "description": "Título impresso \"Bolo de yogurte\". As medidas são o copo do iogurte. Nota manuscrita: \"Fácil\". Sem tempo de forno.",
+    "keywords": [
+      "bolo",
+      "iogurte",
+      "limão",
+      "fácil"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 iogurte",
+      "1 copo de óleo",
+      "3 copos de açúcar",
+      "3 copos de farinha",
+      "4 ovos (claras em castelo)",
+      "Raspa de 1 limão",
+      "1 colher de chá de fermento"
+    ],
+    "steps": [
+      "Batem-se as claras em castelo.",
+      "Misturar tudo e por fim juntar as claras em castelo.",
+      "Vai ao forno."
+    ],
+    "url": "",
+    "photo": {
+      "id": 127022487,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Earl_Grey_Tea_Greek_Yogurt_Cake.jpg/960px-Earl_Grey_Tea_Greek_Yogurt_Cake.jpg",
+      "creator": "Infrogmation of New Orleans",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Earl_Grey_Tea_Greek_Yogurt_Cake.jpg",
+      "title": "Earl Grey Tea Greek Yogurt Cake"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-laranja-ceu",
+    "name": "Bolo de laranja (Céu)",
+    "category": "Bolos",
+    "description": "Nome \"Céu\" escrito à mão ao lado do título. Não indica forno, temperatura nem tempo de cozedura.",
+    "keywords": [
+      "bolo",
+      "laranja"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "9 ovos",
+      "1 caneca e meia de açúcar",
+      "1 caneca e meia de farinha",
+      "Sumo e raspa de laranja",
+      "1 colher de chá de fermento"
+    ],
+    "steps": [
+      "Misturam-se as gemas com o açúcar.",
+      "Juntam-se o sumo e raspa de laranja.",
+      "Junta-se a farinha e o fermento.",
+      "Por fim as claras em castelo."
+    ],
+    "url": "",
+    "photo": {
+      "id": 189508385,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lemon_cake_and_orange_cake_-_Olea_2026-04-10.jpg/960px-Lemon_cake_and_orange_cake_-_Olea_2026-04-10.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Lemon_cake_and_orange_cake_-_Olea_2026-04-10.jpg",
+      "title": "Lemon cake and orange cake - Olea 2026-04-10"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-laranja-fofo-e-humido",
+    "name": "Bolo de laranja fofo e húmido",
+    "category": "Bolos",
+    "description": "\"Bolo de\" escrito à mão por cima do título impresso \"LARANJA FOFO E HÚMIDO\". O número \"3\" das laranjas e a palavra \"fermento\" no modo de preparação estão parcialmente tapados por um reforço de furo. O canto inferior da folha está dobrado e tapa o fim da frase do forno (provavelmente a temperatura). Incompleta: falta a temperatura do forno (canto da folha dobrado).",
+    "keywords": [
+      "bolo",
+      "laranja",
+      "liquidificadora"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 40,
+    "total": 40,
+    "tools": [
+      "Liquidificadora"
+    ],
+    "ingredients": [
+      "3 laranjas médias",
+      "5 ovos",
+      "1 chávena de óleo",
+      "2 chávenas de farinha",
+      "2 chávenas de açúcar",
+      "1 colher de chá de fermento"
+    ],
+    "steps": [
+      "Na liquidificadora coloca-se as laranjas previamente descascadas e cortadas em pedaços, o óleo, o açúcar e os ovos inteiros.",
+      "Bate-se durante 2 minutos.",
+      "Numa taça à parte misturar a farinha e o fermento.",
+      "Juntar a mistura líquida à farinha envolvendo muito bem.",
+      "Levar ao forno pré-aquecido no [...] durante +/- 40 minutos."
+    ],
+    "url": "",
+    "photo": {
+      "id": 63543631,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Chocolate_and_Orange_Sponge_Cake_%284849308778%29.jpg/960px-Chocolate_and_Orange_Sponge_Cake_%284849308778%29.jpg",
+      "creator": "bongo vongo",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chocolate_and_Orange_Sponge_Cake_(4849308778).jpg",
+      "title": "Chocolate and Orange Sponge Cake (4849308778)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-laranja-humido",
+    "name": "Bolo de laranja húmido",
+    "category": "Bolos",
+    "description": "Título impresso \"Bolo de laranja -húmido\". A mesma folha aparece duas vezes no dossier (duas cópias idênticas, nas duas fotografias). Não indica temperatura nem tempo de forno nem como se faz o molho.",
+    "keywords": [
+      "bolo",
+      "laranja",
+      "húmido",
+      "molho"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Bolo",
+      "2 copos altos de açúcar",
+      "9 ovos (claras em castelo)",
+      "1 copo de água",
+      "1 copo de sumo de laranja",
+      "3 copos de farinha",
+      "1 colher e meia de óleo",
+      "1 colher de chá de fermento",
+      "## Molho",
+      "3 laranjas",
+      "2 colheres de sopa de açúcar para regar o bolo"
+    ],
+    "steps": [
+      "Misturar as gemas com o açúcar, juntar um pouco de água ou de sumo, misturar a farinha e o fermento e o restante sumo e água e por fim o óleo.",
+      "Juntam-se as claras em castelo.",
+      "Vai ao forno.",
+      "Rega-se com o molho já feito."
+    ],
+    "url": "",
+    "photo": {
+      "id": 18842215,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Chocolate_chip_pound_cake_with_orange_zest.jpg/960px-Chocolate_chip_pound_cake_with_orange_zest.jpg",
+      "creator": "Chocolate-Dessert-Recipes.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_pound_cake_with_orange_zest.jpg",
+      "title": "Chocolate chip pound cake with orange zest"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-laranja-xl",
+    "name": "Bolo de laranja XL",
+    "category": "Bolos",
+    "description": "Folha impressa com fotografia. Manteiga e farinha para a forma e açúcar em pó foram acrescentados aos ingredientes a partir do modo de preparação. Forno a 180º.",
+    "keywords": [
+      "bolo",
+      "laranja",
+      "xl"
+    ],
+    "yield": 1,
+    "prep": 20,
+    "cook": 45,
+    "total": 65,
+    "tools": [
+      "Batedeira"
+    ],
+    "ingredients": [
+      "5 ovos",
+      "2 chávenas (xícaras) de açúcar",
+      "3 chávenas (xícaras) de farinha com fermento",
+      "Raspa e sumo de uma laranja grande",
+      "1/2 chávena (xícara) de leite",
+      "Manteiga e farinha para a forma",
+      "Açúcar em pó para polvilhar"
+    ],
+    "steps": [
+      "Aquecer o forno a 180º.",
+      "Untar uma forma grande com manteiga e polvilhar com farinha.",
+      "Bater com a batedeira os ovos com o açúcar até que dobre de volume.",
+      "Juntar o sumo e a raspa da laranja.",
+      "Adicionar alternadamente a farinha com o leite.",
+      "Verter o preparado na forma e levar ao forno durante 45 minutos.",
+      "Retirar do forno e deixar arrefecer uns 20 minutos na forma.",
+      "Desenformar.",
+      "Polvilhar com açúcar em pó e já está!"
+    ],
+    "url": "",
+    "photo": {
+      "id": 145000399,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Portakall%C4%B1_damla_%C3%A7ikolatal%C4%B1_bundt_keki.jpg/960px-Portakall%C4%B1_damla_%C3%A7ikolatal%C4%B1_bundt_keki.jpg",
+      "creator": "Samizambak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Portakall%C4%B1_damla_%C3%A7ikolatal%C4%B1_bundt_keki.jpg",
+      "title": "Portakallı damla çikolatalı bundt keki"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-marmore",
+    "name": "Bolo de mármore",
+    "category": "Bolos",
+    "description": "Título impresso \"Bolo de Marmore\". As quantidades entre parênteses (6 ovos, 300 g) estão impressas na folha e correspondem a uma dose maior. Raspa de limão, café e a colher de manteiga da cobertura foram acrescentados aos ingredientes a partir do modo de preparação. O texto está cortado na margem direita da folha (\"encorpora-s\", \"Por fi\", \"com um\", \"chocolat\"), reconstruído pelo contexto. Não indica temperatura nem tempo de forno.",
+    "keywords": [
+      "bolo",
+      "mármore",
+      "chocolate",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "4 ovos (6)",
+      "200 g de farinha (300)",
+      "200 g de açúcar (300)",
+      "200 g de manteiga derretida (300)",
+      "200 g de chocolate (300)",
+      "Raspa de limão",
+      "Um pouco de café",
+      "1 colher de sopa de manteiga quente (para a cobertura)"
+    ],
+    "steps": [
+      "Batem-se as gemas com o açúcar, incorporam-se alternadamente a farinha com a manteiga.",
+      "Por fim misturam-se as claras em castelo.",
+      "Divide-se a massa em 2 partes e perfuma-se uma com raspa de limão, e a outra metade com chocolate ralado derretido num pouco de café (pode-se usar chocolate em pó).",
+      "Unta-se uma forma. Alterna-se a massa.",
+      "Cobre-se com o restante chocolate ralado e derretido com 1 colher de sopa de manteiga quente."
+    ],
+    "url": "",
+    "photo": {
+      "id": 153767468,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Coffee-flavored_marble_loaf_cake.png/960px-Coffee-flavored_marble_loaf_cake.png",
+      "creator": "WhatamIdoing",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Coffee-flavored_marble_loaf_cake.png",
+      "title": "Coffee-flavored marble loaf cake"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-morangos-da-tina",
+    "name": "Bolo de morangos da Tina",
+    "category": "Bolos",
+    "description": "Bolo frio em camadas, montado numa taça e desenformado.",
+    "keywords": [
+      "bolo",
+      "morangos",
+      "chantilly",
+      "natas",
+      "frio"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 bolo de iogurte ou pão de ló",
+      "2 doses de chantilly (4 pacotes de natas)",
+      "2 kg de morangos"
+    ],
+    "steps": [
+      "Fazer um bolo de iogurte ou pão de ló, deixar arrefecer e cortar às fatias.",
+      "Cortar os morangos aos bocados.",
+      "Forrar uma taça com película aderente, deixando excesso nas bordas suficiente para posteriormente cobrir a taça.",
+      "Forrar a taça com uma fina camada de chantilly.",
+      "Começando do fundo, colocar na taça camadas alternadas na seguinte ordem: bolo, chantilly e bocados de morango. A última camada deve ser de bolo.",
+      "Dobrar o excesso de película aderente, cobrindo totalmente o topo da taça. Colocar um prato e compactar bem, empurrando o prato para baixo.",
+      "Colocar no frigorífico 1h30 ou no congelador 30 min.",
+      "Virar o bolo para um prato.",
+      "Cobrir de chantilly e morangos."
+    ],
+    "url": "",
+    "photo": {
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdhEJUjy6JU9ocIeotPC6tHhnW4LZh6H2C-5_EpC7trdIMrAw5qZ3RsSHR&s=10"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-noz",
+    "name": "Bolo de noz",
+    "category": "Bolos",
+    "description": "O primeiro algarismo da quantidade de açúcar está rasgado no impresso (\"?50 gr\"); nota manuscrita ao lado \"(250gr)\", usada. Letra manuscrita \"R\" junto ao título (talvez inicial de quem deu a receita). Manteiga e cobertura acrescentadas a partir do método.",
+    "keywords": [
+      "bolo",
+      "noz",
+      "pão ralado",
+      "chantilly",
+      "ovos moles"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "250 g de açúcar",
+      "250 g de noz picada",
+      "6 ovos",
+      "1 colher (de sopa) bem cheia de pão ralado",
+      "Manteiga para untar",
+      "Ovos moles ou natas batidas em chantilly (para rechear e cobrir)"
+    ],
+    "steps": [
+      "Bate-se o açúcar com as gemas e depois de bem batido junta-se-lhe a noz moída, o pão ralado e por último as claras.",
+      "Deita-se em forma (tipo tabuleiro) untado com manteiga e vai ao forno brando.",
+      "Recheia-se e cobre-se com ovos moles ou natas batidas em chantilly."
+    ],
+    "url": "",
+    "photo": {
+      "id": 188370546,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Coffee_and_walnut_cake_-_The_Happy_Teapot_2026-04-07.jpg/960px-Coffee_and_walnut_cake_-_The_Happy_Teapot_2026-04-07.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Coffee_and_walnut_cake_-_The_Happy_Teapot_2026-04-07.jpg",
+      "title": "Coffee and walnut cake - The Happy Teapot 2026-04-07"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-nozes",
+    "name": "Bolo de nozes",
+    "category": "Bolos",
+    "description": "Folha impressa; o método diz apenas \"Bate-se tudo junto\" (sem forno nem tempo).",
+    "keywords": [
+      "bolo",
+      "nozes",
+      "canela",
+      "vinho do porto"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "250 g de açúcar",
+      "250 g de farinha",
+      "3 ovos",
+      "2 colheres de chá de fermento",
+      "2 colheres de chá de canela",
+      "1 cálice de vinho do Porto ou licor",
+      "1 dl de leite",
+      "Nozes a gosto"
+    ],
+    "steps": [
+      "Bate-se tudo junto."
+    ],
+    "url": "",
+    "photo": {
+      "id": 185680508,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_slice_of_coffee_and_walnut_cake_-_Audit_Room_Caf%C3%A9%2C_Petworth_House.jpg/960px-A_slice_of_coffee_and_walnut_cake_-_Audit_Room_Caf%C3%A9%2C_Petworth_House.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:A_slice_of_coffee_and_walnut_cake_-_Audit_Room_Caf%C3%A9,_Petworth_House.jpg",
+      "title": "A slice of coffee and walnut cake - Audit Room Café, Petworth House"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-nozes-d-irene",
+    "name": "Bolo de nozes (D. Irene)",
+    "category": "Bolos",
+    "description": "Receita da D. Irene; a parte impressa tem só ingredientes, sem modo de preparação. Por baixo, versão manuscrita \"Bolo nozes D. Irene\": 2 ovos; 450 g de farinha; 200 g de açúcar; 2,5 dl de leite; 1 colher de sopa de fermento; nozes a gosto e p.. (resto tapado por um canto de papel dobrado). Incompleta: só ingredientes; sem modo de preparação; versão manuscrita cortada (canto dobrado).",
+    "keywords": [
+      "bolo",
+      "nozes",
+      "irene"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 caneca de farinha",
+      "1 caneca de açúcar",
+      "1 caneca de nozes partidas",
+      "4 ovos (claras em castelo)",
+      "4 colheres de sopa de água"
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 139802830,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Nut_cake_in_Zabrze%2C_Silesian_Voivodeship%2C_Poland%2C_October_2023.jpg/960px-Nut_cake_in_Zabrze%2C_Silesian_Voivodeship%2C_Poland%2C_October_2023.jpg",
+      "creator": "MichalPL",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nut_cake_in_Zabrze,_Silesian_Voivodeship,_Poland,_October_2023.jpg",
+      "title": "Nut cake in Zabrze, Silesian Voivodeship, Poland, October 2023"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-de-nozes-e-maca-carla",
+    "name": "Bolo de nozes e maçã (Carla)",
+    "category": "Bolos",
+    "description": "Nome manuscrito junto ao título: \"(Carla)\". Manteiga e farinha para untar acrescentadas a partir do método.",
+    "keywords": [
+      "bolo",
+      "nozes",
+      "maçã",
+      "canela",
+      "carla"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 30,
+    "total": 30,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "6 ovos",
+      "2 chávenas de açúcar",
+      "3 chávenas de farinha com fermento",
+      "½ chávena de óleo",
+      "1 colher de sopa de canela",
+      "1 colher de chá de fermento",
+      "Nozes cortadas em pedacinhos q.b.",
+      "5 ou 6 maçãs cortadas em pedacinhos",
+      "Manteiga e farinha para untar a forma"
+    ],
+    "steps": [
+      "Coloca-se o açúcar numa taça e juntam-se os ovos inteiros.",
+      "Mexe-se bem até ficarem envolvidos.",
+      "A seguir deita-se a farinha aos poucos sempre a mexer com a colher de pau para ficar homogéneo.",
+      "Em seguida deita-se o óleo e mexe-se bem.",
+      "Depois deita-se a canela, o fermento, as nozes e as maçãs mexendo bem para a massa ficar homogénea.",
+      "Deita-se numa forma untada (com manteiga e farinha) e deixa-se cozer em forno brando +- meia hora."
+    ],
+    "url": "",
+    "photo": {
+      "id": 147845315,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Apple_crumble_cake_2024-04-28.jpg/960px-Apple_crumble_cake_2024-04-28.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Apple_crumble_cake_2024-04-28.jpg",
+      "title": "Apple crumble cake 2024-04-28"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-nicola",
+    "name": "Bolo Nicola",
+    "category": "Bolos",
+    "description": "",
+    "keywords": [
+      "bolo",
+      "calda",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Bolo",
+      "300 gr de açúcar",
+      "240 gr de farinha",
+      "200 gr de manteiga (pasteurizada de vaca)",
+      "8 ovos",
+      "## Calda",
+      "1/4 de litro de leite",
+      "1 casca de limão",
+      "4 colheres de açúcar"
+    ],
+    "steps": [
+      "Mistura-se o açúcar com as gemas, depois a manteiga.",
+      "Juntam-se as claras em castelo e por fim mistura-se a farinha.",
+      "Calda: ferve-se 1/4 de litro de leite com uma casca de limão e 4 colheres de açúcar.",
+      "Por fim rega-se o bolo por cima com esta calda."
+    ],
+    "url": "",
+    "photo": {
+      "id": 60633971,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chocolate_cake_and_Victoria_sponge.jpg/960px-Chocolate_cake_and_Victoria_sponge.jpg",
+      "creator": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chocolate_cake_and_Victoria_sponge.jpg",
+      "title": "Chocolate cake and Victoria sponge"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-ou-torta-de-ovos-ceu-vizinha",
+    "name": "Bolo ou torta de ovos (Céu vizinha)",
+    "category": "Bolos",
+    "description": "Receita da Céu (vizinha). Notas manuscritas: junto aos ovos \"+3\" e \"9\" (dose maior: 9 ovos) e junto ao açúcar \"1,5\" (1,5 chávenas de açúcar). Recheio não especificado. Açúcar para polvilhar acrescentado a partir do método.",
+    "keywords": [
+      "bolo",
+      "torta",
+      "ovos",
+      "torta enrolada",
+      "céu"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "6 ovos (claras em castelo)",
+      "1 chávena de açúcar",
+      "1 chávena e meia de farinha",
+      "Fermento",
+      "Açúcar para polvilhar",
+      "Recheio a gosto"
+    ],
+    "steps": [
+      "Batem-se as gemas com o açúcar e juntam-se de seguida farinha com o fermento.",
+      "Por fim as claras em castelo.",
+      "Vai ao forno.",
+      "Se for torta desenforma-se para um pano borrifado com água e polvilhado com açúcar. Rechear e enrolar ainda quente."
+    ],
+    "url": "",
+    "photo": {
+      "id": 146963686,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Fresh_strawberry_roll_cake_-_Ikigai_Coffee_2024-03-31.jpg/960px-Fresh_strawberry_roll_cake_-_Ikigai_Coffee_2024-03-31.jpg",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_strawberry_roll_cake_-_Ikigai_Coffee_2024-03-31.jpg",
+      "title": "Fresh strawberry roll cake - Ikigai Coffee 2024-03-31"
+    },
+    "empty": false
+  },
+  {
+    "slug": "bolo-sem-ovos-d-ana",
+    "name": "Bolo sem ovos (D. Ana)",
+    "category": "Bolos",
+    "description": "Receita da D. Ana. Não indica forno nem tempo de cozedura.",
+    "keywords": [
+      "bolo",
+      "sem ovos",
+      "vinho do porto",
+      "canela",
+      "frutos secos",
+      "ana"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "Meia chávena de açúcar",
+      "Meia chávena de leite",
+      "Meia chávena de farinha branca de neve",
+      "1 cálice de vinho do Porto",
+      "1 colher de canela",
+      "Frutos secos (noz, passas de uva...)"
+    ],
+    "steps": [
+      "Mexer tudo e por fim juntar as frutas secas."
+    ],
+    "url": "",
+    "photo": {
+      "id": 136832332,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Victoria_Sponge_Cake.jpg/960px-Victoria_Sponge_Cake.jpg",
+      "creator": "Victoria Spongebob",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Victoria_Sponge_Cake.jpg",
+      "title": "Victoria Sponge Cake"
+    },
+    "empty": false
+  },
+  {
+    "slug": "broinhas-de-batata-com-casca",
+    "name": "Broinhas de batata com casca",
+    "category": "Bolinhos e biscoitos",
+    "description": "Recorte impresso na metade inferior da página dos Coscorões; só aparecem os ingredientes, o modo de preparação deve estar noutra página. Receita diferente das \"Broinhas\" (1797176828225.jpg). Incompleta: só ingredientes; continua noutra página (falta o modo de preparação).",
+    "keywords": [
+      "broinhas",
+      "batata",
+      "erva-doce",
+      "natal"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 kg de batatas",
+      "1 kg de farinha branca de neve",
+      "750 g de açúcar",
+      "6 ovos",
+      "1 colher de sopa de fermento Royal",
+      "Raspa de limão",
+      "1 pacote de erva-doce (50 g)"
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 97376708,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Purple_sweet_potato_sangtu-gwaja.jpg/960px-Purple_sweet_potato_sangtu-gwaja.jpg",
+      "creator": "Hyeon-Jeong Suk",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Purple_sweet_potato_sangtu-gwaja.jpg",
+      "title": "Purple sweet potato sangtu-gwaja"
+    },
+    "empty": false
+  },
+  {
+    "slug": "broinhas-lurdes",
+    "name": "Broinhas (Lurdes)",
+    "category": "Bolinhos e biscoitos",
+    "description": "Nome manuscrito junto ao título, lido como \"Lurdes\". Os \"1\" das quantidades de farinha e açúcar estão reescritos à mão sobre o impresso. Início das linhas do método danificado pela capa plástica (\"Coze\", \"passa-se\", \"Deixa-se\", \"Junta-se\" reconstruídos). Sal e farinha para polvilhar acrescentados a partir do método.",
+    "keywords": [
+      "broinhas",
+      "batata",
+      "canela",
+      "erva-doce",
+      "frutos secos",
+      "natal",
+      "lurdes"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Passe-vite"
+    ],
+    "ingredients": [
+      "2 kg de batata",
+      "1 kg de farinha branca de neve",
+      "1 kg de açúcar",
+      "2 ovos",
+      "1 colher de sopa de fermento",
+      "1 colher de sopa de canela",
+      "1 colher de sopa de erva-doce",
+      "1 copo de leite morno",
+      "Frutas (passas, pinhão, figo, nozes, cabaço, uvas)",
+      "Um pouco de sal (para cozer a batata)",
+      "Farinha para polvilhar o tabuleiro"
+    ],
+    "steps": [
+      "Coze-se a batata (um pouco de sal) e passa-se pelo passe-vite.",
+      "Deixa-se arrefecer.",
+      "Junta-se o açúcar, depois os ovos, o leite (morno), a erva-doce, a canela e a farinha com o fermento.",
+      "Por fim juntam-se as frutas partidas aos bocados.",
+      "Tendem-se as broinhas e vão ao forno num tabuleiro polvilhado com farinha."
+    ],
+    "url": "",
+    "photo": {
+      "id": 77608032,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Broa_de_mel_20181214.jpg/960px-Broa_de_mel_20181214.jpg",
+      "creator": "Londonjackbooks",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Broa_de_mel_20181214.jpg",
+      "title": "Broa de mel 20181214"
+    },
+    "empty": false
+  },
+  {
+    "slug": "charlote-de-pessego",
+    "name": "Charlote de pêssego",
+    "category": "Sobremesas",
+    "description": "Folha impressa. O texto diz \"durante horas\" sem indicar o número de horas.",
+    "keywords": [
+      "charlote",
+      "pêssego",
+      "palitos la reine",
+      "pudim"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 lata de pêssegos",
+      "450 g de palitos la Reine",
+      "1 pudim instantâneo",
+      "½ l de leite do dia para o pudim"
+    ],
+    "steps": [
+      "Abra a lata de pêssegos e escorra a calda.",
+      "Forre interiormente uma forma de palitos de la reine com a parte lisa virada para dentro.",
+      "Guarneça a cavidade com camadas sucessivas de pedaços de pêssego.",
+      "Sobre cada camada de pêssego deite um pouco de pudim, previamente feito segundo as instruções do fabricante. A última camada deve ser palitos.",
+      "Tape com um prato e calque com um peso.",
+      "Guarde no frigorífico durante horas.",
+      "Desenforme só na altura de servir."
+    ],
+    "url": "",
+    "photo": {
+      "id": 154105786,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/02024_1150_Charlotte_%28dessert%29.jpg/960px-02024_1150_Charlotte_%28dessert%29.jpg",
+      "creator": "Silar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:02024_1150_Charlotte_(dessert).jpg",
+      "title": "02024 1150 Charlotte (dessert)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "coscoroes",
+    "name": "Coscorões",
+    "category": "Bolinhos e biscoitos",
+    "description": "Recorte impresso com fotografia. O título impresso foi corrigido à mão para \"Coscorões\". A frase \"Amassa-se até se\" está escrita à mão, completando o texto impresso parcialmente apagado (\"Q..ndo despegar das mãos está pronta\"). Óleo para fritar acrescentado (mencionado só no método).",
+    "keywords": [
+      "coscorões",
+      "fritos",
+      "aguardente",
+      "laranja",
+      "natal"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Rolo da massa"
+    ],
+    "ingredients": [
+      "0,5 kg de farinha sem fermento",
+      "9 colheres de sopa de leite",
+      "4 colheres de aguardente",
+      "4 colheres de óleo",
+      "4 colheres de azeite",
+      "2 ovos",
+      "Sumo de 1 laranja",
+      "1 pitada de sal",
+      "Óleo para fritar"
+    ],
+    "steps": [
+      "Aquecem-se ligeiramente as partes líquidas (leite, aguardente, óleo, azeite).",
+      "Junta-se e amassam-se a farinha, os ovos, sumo de 1 laranja, 1 pitada de sal.",
+      "Amassa-se até se despegar das mãos; quando despegar das mãos está pronta.",
+      "Estende-se a massa com um rolo e cortam-se aos quadrados, dá-se um corte no meio e vai a fritar."
+    ],
+    "url": "",
+    "photo": {
+      "id": 11194382,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Fried_Dough_Toppings.jpg/960px-Fried_Dough_Toppings.jpg",
+      "creator": "Arge300exx",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Fried_Dough_Toppings.jpg",
+      "title": "Fried Dough Toppings"
+    },
+    "empty": false
+  },
+  {
+    "slug": "doce-da-dr-teresa",
+    "name": "Doce da Dr.ª Teresa",
+    "category": "Sobremesas",
+    "description": "Título impresso \"Doce da Dr. Teresa\". Corrigidos erros de escrita do original (\"leita\", \"leitwe\", \"luma\"). Café forte e claras em castelo mencionados só no método (acrescentados aos ingredientes).",
+    "keywords": [
+      "doce",
+      "leite condensado",
+      "palitos la reine",
+      "natas",
+      "café",
+      "amêndoa",
+      "teresa"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 lata de leite condensado",
+      "4 gemas",
+      "Palitos la reine",
+      "1 chávena de leite",
+      "1 pacote de natas",
+      "Amêndoa torrada q.b. para cobrir",
+      "Café forte (para embeber os palitos)",
+      "Claras em castelo (das 4 gemas)"
+    ],
+    "steps": [
+      "Juntam-se o leite condensado, 1 chávena de leite e as gemas e leva-se ao lume a engrossar.",
+      "Coloca-se este creme num pirex e cobre-se com palitos la reine embebidos em café forte.",
+      "Por cima põe-se a mistura (natas batidas com chantilly mais as claras em castelo).",
+      "Vai ao frigorífico.",
+      "Antes de servir coloca-se por cima amêndoa torrada."
+    ],
+    "url": "",
+    "photo": {
+      "id": 101188384,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Classic_Italian_Tiramisu-3_%2829989504485%29.jpg/960px-Classic_Italian_Tiramisu-3_%2829989504485%29.jpg",
+      "creator": "Sharon Chen from Austin, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg",
+      "title": "Classic Italian Tiramisu-3 (29989504485)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "doce-de-ovos-e-pessego",
+    "name": "Doce de ovos e pêssego",
+    "category": "Sobremesas",
+    "description": "O número de ovos impresso está rasgado; há um '5' manuscrito por cima, usado como quantidade. Pequenos rasgões na margem esquerda ('adicione', 'Finalmente' reconstruídos).",
+    "keywords": [
+      "doce",
+      "ovos",
+      "pêssego",
+      "gelatina",
+      "chantilly",
+      "frigorífico"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "5 ovos",
+      "4 colheres de sopa de açúcar",
+      "1 colher de sobremesa de farinha maisena",
+      "1 pacote de gelatina de pêssego",
+      "5 dl de leite",
+      "## Para enfeitar",
+      "Chantilly q.b.",
+      "4 pêssegos de conserva"
+    ],
+    "steps": [
+      "Separe as gemas das claras. Bata estas últimas em castelo firme e reserve.",
+      "Bata as gemas com o açúcar e a farinha maisena. Aos poucos junte o leite quente.",
+      "Leve a mistura ao lume, mexendo sempre só até levantar fervura e engrossar.",
+      "Já fora do lume, adicione a gelatina e dissolva-a muito bem.",
+      "Finalmente acrescente as claras em castelo.",
+      "Coloque este preparado dentro duma taça e vai ao frigorífico.",
+      "Depois de frio enfeite com chantilly e pêssegos cortados em meias luas."
+    ],
+    "url": "",
+    "photo": {
+      "id": 94207748,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pink_peach_dessert_from_chateraise.jpg/960px-Pink_peach_dessert_from_chateraise.jpg",
+      "creator": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pink_peach_dessert_from_chateraise.jpg",
+      "title": "Pink peach dessert from chateraise"
+    },
+    "empty": false
+  },
+  {
+    "slug": "empadas-de-carne-lurdes",
+    "name": "Empadas de carne (Lurdes)",
+    "category": "Salgados",
+    "description": "Receita da Lurdes. O original diz \"margarida\" (corrigido para margarina). \"2 \" \" leite\" interpretado como 2 chávenas almoçadeiras de leite. O recheio de carne passada e a margarina para untar são mencionados só no método (acrescentados aos ingredientes); não há receita do recheio nem tempo de forno. Incompleta: falta a receita do recheio de carne.",
+    "keywords": [
+      "empadas",
+      "carne",
+      "salgados",
+      "lurdes"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Forminhas pequenas"
+    ],
+    "ingredients": [
+      "2 chávenas almoçadeiras de farinha",
+      "2 chávenas almoçadeiras de leite",
+      "2 colheres de sopa de margarina derretida",
+      "1 colher de chá de fermento Royal",
+      "4 ovos (claras em castelo)",
+      "1 colher de chá de sal",
+      "Recheio de carne passada",
+      "Margarina para untar as forminhas"
+    ],
+    "steps": [
+      "Amassa-se a farinha, o sal e o leite e o fermento, junta-se a margarina derretida e as gemas.",
+      "Bate-se muito bem e por fim juntam-se as claras em castelo.",
+      "Coloca-se uma colher de chá desta massa e uma colher de recheio de carne passada em cada forminha.",
+      "Vai ao forno em forminhas pequenas (untadas com margarina)."
+    ],
+    "url": "",
+    "photo": {
+      "id": 14841548,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Empadas_de_frango_Vila_Isabel_Rio_de_Janeiro_Brasil.jpg/960px-Empadas_de_frango_Vila_Isabel_Rio_de_Janeiro_Brasil.jpg",
+      "creator": "Eduardo P",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Empadas_de_frango_Vila_Isabel_Rio_de_Janeiro_Brasil.jpg",
+      "title": "Empadas de frango Vila Isabel Rio de Janeiro Brasil"
+    },
+    "empty": false
+  },
+  {
+    "slug": "ensopado-do-ze",
+    "name": "Ensopado do Zé",
+    "category": "Receitas do Zé",
+    "description": "Eu sei lá como faço isso!!! Ponho o que me apetece!",
+    "keywords": [
+
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 130647172,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ensopado_de_borrego%2C_%C3%93bidos.jpg/960px-Ensopado_de_borrego%2C_%C3%93bidos.jpg",
+      "creator": "GualdimG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ensopado_de_borrego,_%C3%93bidos.jpg",
+      "title": "Ensopado de borrego, Óbidos"
+    },
+    "empty": true
+  },
+  {
+    "slug": "esparguete-a-carbonara",
+    "name": "Esparguete à carbonara",
+    "category": "Pratos principais",
+    "description": "Fonte: SaborIntenso.com.",
+    "keywords": [
+      "massa",
+      "esparguete",
+      "carbonara",
+      "bacon",
+      "cogumelos"
+    ],
+    "yield": 4,
+    "prep": 0,
+    "cook": 15,
+    "total": 15,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "300 g de esparguete",
+      "1 colher de sopa de margarina",
+      "1 dente de alho picado",
+      "200 g de bacon cortado em cubinhos",
+      "200 g de cogumelos frescos laminados",
+      "350 ml de natas",
+      "3 gemas de ovo",
+      "1 colher de sopa de queijo ralado",
+      "Sal q.b.",
+      "Pimenta q.b.",
+      "Noz-moscada q.b.",
+      "Óleo q.b.",
+      "Queijo ralado q.b. (para servir)"
+    ],
+    "steps": [
+      "Numa panela com água a ferver, tempere com sal e coloque um fio de óleo. Junte o esparguete, mexa bem e deixe cozer durante 10 minutos.",
+      "Num tacho leve ao lume a margarina e o alho. Quando estiver quente, junte o bacon e deixe fritar um pouco. Junte os cogumelos e deixe fritar tudo até perderem a água.",
+      "Tempere as natas com pimenta e noz-moscada. Junte as gemas e a colher de sopa de queijo ralado. Misture tudo.",
+      "Junte o esparguete cozido e escorrido ao bacon e misture tudo. Junte as natas e envolva tudo. Apague o lume de imediato.",
+      "Sirva com queijo ralado à parte."
+    ],
+    "url": "",
+    "photo": {
+      "id": 18746443,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Spaghetti_alla_Carbonara_%28Madrid%29.JPG/960px-Spaghetti_alla_Carbonara_%28Madrid%29.JPG",
+      "creator": "Tamorlan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara_(Madrid).JPG",
+      "title": "Spaghetti alla Carbonara (Madrid)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "feijoada-do-ze",
+    "name": "Feijoada do Zé",
+    "category": "Receitas do Zé",
+    "description": "Eu sei lá como faço isso!!! Ponho o que me apetece!",
+    "keywords": [
+
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 97417189,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Feijoada_%C3%A0_brasileira_-02.jpg/960px-Feijoada_%C3%A0_brasileira_-02.jpg",
+      "creator": "Bradleyzm",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_brasileira_-02.jpg",
+      "title": "Feijoada à brasileira -02"
+    },
+    "empty": true
+  },
+  {
+    "slug": "iscas-de-figado-do-ze",
+    "name": "Iscas de fígado do Zé",
+    "category": "Receitas do Zé",
+    "description": "Eu sei lá como faço isso!!! Ponho o que me apetece!",
+    "keywords": [
+
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 6204087,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chicken_Livers.jpg/960px-Chicken_Livers.jpg",
+      "creator": "Joe Foodie",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_Livers.jpg",
+      "title": "Chicken Livers"
+    },
+    "empty": true
+  },
+  {
+    "slug": "leite-creme",
+    "name": "Leite creme",
+    "category": "Sobremesas",
+    "description": "Folha impressa. No método a maisena é chamada \"farinha\".",
+    "keywords": [
+      "leite creme",
+      "leite",
+      "gemas",
+      "maisena",
+      "limão",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Varinha mágica"
+    ],
+    "ingredients": [
+      "200 g de açúcar",
+      "1 litro de leite",
+      "3 gemas",
+      "2 colheres de sopa de maisena",
+      "1 casca de limão",
+      "1 casca de canela"
+    ],
+    "steps": [
+      "Põe-se o leite a ferver com 1 casca de limão e canela.",
+      "Desfaz-se a farinha com 1 pouco de leite.",
+      "Junta-se o açúcar e as gemas.",
+      "Por fim o leite todo e vai ao lume a levantar fervura.",
+      "Se talhar passa-se com a varinha."
+    ],
+    "url": "",
+    "photo": {
+      "id": 120726295,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cr%C3%A8me_br%C3%BBl%C3%A9e_at_restaurant_in_Zushi.jpg/960px-Cr%C3%A8me_br%C3%BBl%C3%A9e_at_restaurant_in_Zushi.jpg",
+      "creator": "Syced",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_br%C3%BBl%C3%A9e_at_restaurant_in_Zushi.jpg",
+      "title": "Crème brûlée at restaurant in Zushi"
+    },
+    "empty": false
+  },
+  {
+    "slug": "linguini-com-lulas-picantes",
+    "name": "Linguini com lulas picantes",
+    "category": "Pratos principais",
+    "description": "Dificuldade: fácil. Receita de revista.",
+    "keywords": [
+      "massa",
+      "linguini",
+      "lulas",
+      "picante",
+      "marisco"
+    ],
+    "yield": 4,
+    "prep": 0,
+    "cook": 0,
+    "total": 35,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "500 g de lulas cortadas em pedaços",
+      "1 limão (sumo)",
+      "1 colher de sopa de pó de malagueta",
+      "1 cebola",
+      "4 dentes de alho",
+      "200 g de pasta de tomate",
+      "1 copo de vinho branco",
+      "Água q.b.",
+      "500 g de linguini",
+      "3 colheres de sopa de salsa picada",
+      "Sal e pimenta q.b.",
+      "Azeite q.b."
+    ],
+    "steps": [
+      "Tempere as lulas com sal, pimenta, o sumo de limão e metade do pó de malagueta. Reserve.",
+      "Refogue a cebola e os alhos picados numa frigideira com azeite durante três minutos. Aumente o lume, adicione as lulas e deixe cozinhar até ficarem ligeiramente tostadas.",
+      "Refresque com o vinho branco, junte a pasta de tomate, metade da salsa e o restante pó de malagueta. Cozinhe em lume brando por 12 minutos. Se achar necessário, junte um pouco de água.",
+      "Coza a massa conforme as instruções da embalagem. Quando estiver cozinhada, escorra-a e envolva-a na mistura das lulas.",
+      "Sirva de imediato polvilhado com salsa."
+    ],
+    "url": "",
+    "photo": {
+      "id": 147667608,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Squid_ink_pasta_dish.jpg/960px-Squid_ink_pasta_dish.jpg",
+      "creator": "Joy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Squid_ink_pasta_dish.jpg",
+      "title": "Squid ink pasta dish"
+    },
+    "empty": false
+  },
+  {
+    "slug": "merendeiras-d-irene",
+    "name": "Merendeiras (D. Irene)",
+    "category": "Pão e massas",
+    "description": "Nome manuscrito sob o título: \"D. Irene\". Açúcar impresso \"1 kg\", corrigido à mão para \"750 g\" (usado o valor manuscrito). A página só tem ingredientes, sem modo de preparação. Incompleta: só ingredientes.",
+    "keywords": [
+      "merendeiras",
+      "batata",
+      "frutos secos",
+      "nozes",
+      "passas",
+      "erva-doce",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 kg de batata",
+      "1 kg de farinha",
+      "750 g de açúcar",
+      "Frutas secas: nozes partidas, passas...",
+      "6 ovos",
+      "Erva-doce",
+      "2 colheres de canela",
+      "1 colher de fermento",
+      "2 colheres de manteiga derretida"
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 90554023,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/960px-Home_made_sour_dough_bread.jpg",
+      "creator": "Tomascastelazo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_made_sour_dough_bread.jpg",
+      "title": "Home made sour dough bread"
+    },
+    "empty": false
+  },
+  {
+    "slug": "molotof-com-doce-de-ovos",
+    "name": "Molotof com doce de ovos",
+    "category": "Sobremesas",
+    "description": "Título impresso: \"Molotof com Doce de Ovos SABOR INTENSO\". Folha rasgada: \"Caramelo líqui[do q.b.]\" reconstruído; as últimas linhas do passo 7 estão rasgadas/cortadas e o resto da receita (finalizar o doce de ovos e montar com amêndoa) falta. Secções \"## Doce de ovos\" acrescentadas pela transcrição. Incompleta: faltam os passos após \"Mexa muito bem com uma colher e leve nov..\" (página rasgada; possível continuação noutra página).",
+    "keywords": [
+      "molotof",
+      "doce de ovos",
+      "claras",
+      "caramelo",
+      "amêndoa"
+    ],
+    "yield": 1,
+    "prep": 15,
+    "cook": 20,
+    "total": 35,
+    "tools": [
+      "Forma com buraco"
+    ],
+    "ingredients": [
+      "12 ovos à temperatura ambiente",
+      "12 colheres de sopa de açúcar",
+      "1 pitada de sal",
+      "Caramelo líquido q.b.",
+      "## Doce de ovos",
+      "250 ml de água",
+      "280 g de açúcar",
+      "2 casquinhas de limão",
+      "Amêndoa laminada torrada"
+    ],
+    "steps": [
+      "Forre muito bem com caramelo líquido uma forma grande antiaderente com buraco.",
+      "Parta os ovos e separe as gemas das claras. Coloque as gemas numa taça e as claras numa tigela grande ou num alguidar.",
+      "Às claras, junte uma pitada de sal e bata muito bem em castelo. Quando as claras estiverem bem consistentes e sem parar de bater, adicione as 12 colheres de açúcar uma a uma. Bata muito bem até que fique um merengue. Por fim, adicione 1 colher de sopa de caramelo e bata mais um pouco. É importante que as claras fiquem bem batidas. Todo o processo deve demorar aproximadamente 15 minutos.",
+      "Na forma, espalhe colheres de claras. Vá alisando e bata a forma na bancada para que fique tudo bem compacto.",
+      "Leve ao forno pré-aquecido nos 180 °C de modo a que a forma fique bem centrada no forno. Deixe cozer durante 20 minutos.",
+      "Passados os 20 min. abra ligeiramente a porta do forno e desligue-o. Deixe o Molotof arrefecer durante 30 minutos no forno. Depois de frio, desenforme-o.",
+      "Entretanto, faça o doce de ovos. Num tacho leve ao lume a água, os 280 g de açúcar e as casquinhas de limão. Mexa e deixe ferver. Quando entrar no ponto de ebulição, deixe ferver durante 5 minutos. Passados os 5 minutos, apague o lume, retire as casquinhas de limão e deixe arrefecer a calda.",
+      "Mexa as gemas com um garfo. Passe as gemas numa rede fina e misture-as com a calda morna.",
+      "Mexa muito bem com uma colher e leve nov[amente ao lume] ...",
+      "Deixe cozinh[ar] ..."
+    ],
+    "url": "",
+    "photo": {
+      "id": 171395425,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pudingo_Molotof.jpg/960px-Pudingo_Molotof.jpg",
+      "creator": "Super nabla",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pudingo_Molotof.jpg",
+      "title": "Pudingo Molotof"
+    },
+    "empty": false
+  },
+  {
+    "slug": "molotof-sem-forno",
+    "name": "Molotof sem forno",
+    "category": "Sobremesas",
+    "description": "O número de gemas está tapado pela argola do dossier (provavelmente 8, como as claras). Nota manuscrita na margem direita, na vertical: \"Agosto, Set., Out., Nov.\" (leitura provável). O texto é cortado no fundo da página (dobra/rasgão) e continua noutra página; o modo de fazer o creme de gemas não aparece. Incompleta: continua noutra página: faltam os passos após verter na forma (frigorífico, creme de gemas).",
+    "keywords": [
+      "molotof",
+      "sem forno",
+      "gelatina",
+      "claras",
+      "caramelo",
+      "microondas"
+    ],
+    "yield": 1,
+    "prep": 5,
+    "cook": 0,
+    "total": 5,
+    "tools": [
+      "Microondas"
+    ],
+    "ingredients": [
+      "8 claras",
+      "8 colheres de sopa de açúcar",
+      "7 folhas de gelatina",
+      "Caramelo",
+      "## Para o creme",
+      "? gemas",
+      "200 g de açúcar",
+      "1,5 dl de água"
+    ],
+    "steps": [
+      "Colocar a gelatina em água fria durante 5 minutos. Depois escorrer e levar ao microondas 30 segundos. Deixar arrefecer.",
+      "Bater as claras em castelo, adicionar o caramelo em fio (a gosto) e, batendo sempre, juntar a gelatina derretida.",
+      "Bater mais um pouco para ligar bem.",
+      "Passar a forma por água fria e verter a mistura na forma. Bater bem com a forma na banca [para tirar as] bolhas de ar ..."
+    ],
+    "url": "",
+    "photo": {
+      "id": 81958105,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%22Far%C3%B3fias%E2%80%9D_meringue_dessert_at_O_Faia_%2847851049571%29.jpg/960px-%22Far%C3%B3fias%E2%80%9D_meringue_dessert_at_O_Faia_%2847851049571%29.jpg",
+      "creator": "MollySVH",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%22Far%C3%B3fias%E2%80%9D_meringue_dessert_at_O_Faia_(47851049571).jpg",
+      "title": "\"Farófias” meringue dessert at O Faia (47851049571)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "natas-do-ceu",
+    "name": "Natas do céu",
+    "category": "Sobremesas",
+    "description": "Quantidades de natas, amêndoa e açúcar (para o chantilly) não indicadas. O uso das claras não é referido.",
+    "keywords": [
+      "natas do céu",
+      "ovos moles",
+      "chantilly",
+      "bolacha maria",
+      "amêndoa"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Pirex"
+    ],
+    "ingredients": [
+      "Natas",
+      "6 ovos",
+      "Amêndoa e açúcar",
+      "## Ovos moles",
+      "6 colheres de sopa de açúcar",
+      "Água q.b. (a cobrir o açúcar)",
+      "## Camadas",
+      "1 pacote de bolacha Maria ralada",
+      "Amêndoa pelada, torrada e ralada"
+    ],
+    "steps": [
+      "Ovos moles: 6 colheres de sopa de açúcar coberto com água. Leva-se ao lume a fazer ponto de pérola.",
+      "Deixa-se arrefecer um pouco e juntam-se as gemas (batidas). Leva-se ao lume a engrossar.",
+      "Faz-se chantilly.",
+      "Num pirex põe-se camadas de: 1. bolacha com amêndoa; 2. chantilly; 3. ovos moles.",
+      "Cobre-se com ovos moles e amêndoa torrada.",
+      "Vai ao frigorífico."
+    ],
+    "url": "",
+    "photo": {
+      "id": 39067627,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Natas_do_C%C3%A9u_%28Portugal_cuisine%29.JPG/960px-Natas_do_C%C3%A9u_%28Portugal_cuisine%29.JPG",
+      "creator": "MOs810",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Natas_do_C%C3%A9u_(Portugal_cuisine).JPG",
+      "title": "Natas do Céu (Portugal cuisine)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "paelha-do-ze",
+    "name": "Paelha do Zé",
+    "category": "Receitas do Zé",
+    "description": "Eu sei lá como faço isso!!! Ponho o que me apetece!",
+    "keywords": [
+
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 107659196,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Paella_de_fruit_de_mer.jpg/960px-Paella_de_fruit_de_mer.jpg",
+      "creator": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Paella_de_fruit_de_mer.jpg",
+      "title": "Paella de fruit de mer"
+    },
+    "empty": true
+  },
+  {
+    "slug": "panquecas-simples",
+    "name": "Panquecas simples",
+    "category": "Pão e massas",
+    "description": "A impressão está cortada na margem direita (e algumas letras na esquerda): o final de várias linhas falta. Trechos entre [ ] são reconstrução pelo contexto ou partes em falta; o tempo de repouso ('pelo m..') não se consegue ler. Rende 12 panquecas. Incompleta: texto da preparação cortado na margem direita (tempo de repouso e partes das frases em falta).",
+    "keywords": [
+      "panquecas",
+      "pequeno-almoço"
+    ],
+    "yield": 12,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Vara de arames",
+      "Frigideira anti-aderente"
+    ],
+    "ingredients": [
+      "1 chávena de farinha",
+      "1 chávena de leite (usei meio gordo)",
+      "½ chávena de açúcar",
+      "3 ovos",
+      "1 colher de chá de fermento químico (tipo Royal)",
+      "Uma pitada de sal",
+      "Manteiga"
+    ],
+    "steps": [
+      "Junte tudo numa tigela e com uma vara de arames vá bat[endo até a] massa ficar sem grumos.",
+      "Após a massa estar bem misturada deixe repousar pelo m[enos ...].",
+      "Prepare frigideira anti-aderente, para cada panqueca tem [...] manteiga ou margarina de cozinha.",
+      "Convém que o lume esteja médio para não queimar, quan[do] a panqueca estiver com bolinhas é sinal que pode-s[e virar ...].",
+      "[...] servi simples para os meus idosos, mas a família prefer[e com] morango ou nutella."
+    ],
+    "url": "",
+    "photo": {
+      "id": 79696538,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg/960px-Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+      "creator": "Mae Mu",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+      "title": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts"
+    },
+    "empty": false
+  },
+  {
+    "slug": "pudim-flan",
+    "name": "Pudim flan",
+    "category": "Sobremesas",
+    "description": "Página só com ingredientes e 'Duração de cozedura 25 min'; sem modo de preparação. Impresso '5 5 ovos inteiros' (repetição tipográfica). Número '55' manuscrito junto ao título (provável número de página). Incompleta: só ingredientes e tempo de cozedura, sem modo de preparação.",
+    "keywords": [
+      "pudim",
+      "flan",
+      "caramelo",
+      "ovos",
+      "leite",
+      "canela",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 25,
+    "total": 25,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "200 g de açúcar",
+      "5 ovos inteiros",
+      "0,5 l de leite",
+      "1 pauzinho de canela",
+      "1 casca de limão",
+      "## Caramelo",
+      "200 g de açúcar",
+      "Água q.b."
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 1749396,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Homemade_Flan.jpg/960px-Homemade_Flan.jpg",
+      "creator": "Cary Bass",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Homemade_Flan.jpg",
+      "title": "Homemade Flan"
+    },
+    "empty": false
+  },
+  {
+    "slug": "pudim-ovos",
+    "name": "Pudim ovos",
+    "category": "Sobremesas",
+    "description": "Caramelo acrescentado aos ingredientes a partir do método. O mesmo texto de preparação aparece por engano na folha da Tarte de natas.",
+    "keywords": [
+      "pudim",
+      "ovos",
+      "pudim mandarim",
+      "caramelo",
+      "leite"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 3,
+    "total": 3,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 litro de leite",
+      "6 ovos",
+      "200 g de açúcar",
+      "1 pudim Mandarim",
+      "Caramelo para forrar a forma"
+    ],
+    "steps": [
+      "Separam-se as gemas das claras.",
+      "Misturam-se as gemas com o açúcar, acrescenta-se o leite com o pudim Mandarim desfeito num pouco de leite.",
+      "Leva-se tudo ao lume a cozer (ferver mais ou menos 3 min), retira-se do lume.",
+      "Juntam-se as claras em castelo.",
+      "Vão ao frigorífico numa forma de bolo forrada com caramelo."
+    ],
+    "url": "",
+    "photo": {
+      "id": 2027535,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Italian_Creme_Caramel.JPG/960px-Italian_Creme_Caramel.JPG",
+      "creator": "BokuAlec",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Italian_Creme_Caramel.JPG",
+      "title": "Italian Creme Caramel"
+    },
+    "empty": false
+  },
+  {
+    "slug": "queques-de-cenoura",
+    "name": "Queques de cenoura",
+    "category": "Bolinhos e biscoitos",
+    "description": "A página só diz \"Misturar todos os ingredientes\"; não indica forma, tempo nem temperatura de forno. Incompleta: faltam os passos após \"Misturar todos os ingredientes\" (cozedura não indicada).",
+    "keywords": [
+      "queques",
+      "cenoura",
+      "bolinhos"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "2 ovos inteiros e uma gema",
+      "200 g de açúcar",
+      "200 g de farinha",
+      "1 colher de chá de fermento",
+      "150 g de cenoura ralada",
+      "150 g de manteiga Vaqueiro"
+    ],
+    "steps": [
+      "Misturar todos os ingredientes."
+    ],
+    "url": "",
+    "photo": {
+      "id": 73860865,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Carrot_Pineapple_Sunshine_Muffins_%28140491225%29.jpeg/960px-Carrot_Pineapple_Sunshine_Muffins_%28140491225%29.jpeg",
+      "creator": "J Doll",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrot_Pineapple_Sunshine_Muffins_(140491225).jpeg",
+      "title": "Carrot Pineapple Sunshine Muffins (140491225)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "quiche-dani",
+    "name": "Quiche (Dani)",
+    "category": "Salgados",
+    "description": "Página com o nome 'Dani' por baixo do título. Cenoura, fiambre e queijo aparecem só na preparação. Ortografia original 'corgete', 'broculos', 'alho frances' corrigida. Algumas letras na margem esquerda cortadas ('ambém', 'ueijo') e 'milho e' parcialmente tapado por um furo; reconstruídos pelo contexto. Número manuscrito riscado ('54'/'56'). Inclui fotografia.",
+    "keywords": [
+      "quiche",
+      "legumes",
+      "ovos",
+      "cogumelos",
+      "brócolos"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 20,
+    "total": 20,
+    "tools": [
+      "Pirex"
+    ],
+    "ingredients": [
+      "5 ovos",
+      "massa folhada ou quebrada",
+      "Azeite",
+      "alho francês",
+      "curgete",
+      "brócolos",
+      "milho",
+      "cogumelos",
+      "cenoura",
+      "fiambre (opcional)",
+      "queijo (opcional)"
+    ],
+    "steps": [
+      "Refogam-se com um pouco de azeite, cenoura, alho francês, curgete com casca e fina, brócolos, milho, cogumelos.",
+      "Deixa-se esfriar.",
+      "A massa estende-se dentro do pirex, juntamente com o papel vegetal que traz.",
+      "Verte-se os legumes por cima da massa (se tiver molho escorre-se) e depois põe-se os ovos batidos.",
+      "Por cima pode e também pode colocar-se fiambre, queijo, cogumelos, alho francês, cenoura, brócolos e vai ao forno 20 min."
+    ],
+    "url": "",
+    "photo": {
+      "id": 156359702,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Quiche_and_salad_at_Paris_Bakery.jpg/960px-Quiche_and_salad_at_Paris_Bakery.jpg",
+      "creator": "Ruth Hartnup",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quiche_and_salad_at_Paris_Bakery.jpg",
+      "title": "Quiche and salad at Paris Bakery"
+    },
+    "empty": false
+  },
+  {
+    "slug": "rancho-a-moda-do-ze",
+    "name": "Rancho à moda do Zé",
+    "category": "Receitas do Zé",
+    "description": "Eu sei lá como faço isso!!! Ponho o que me apetece!",
+    "keywords": [
+
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 1472617,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Rancho_de_viseu.jpg",
+      "creator": "Adrião",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Rancho_de_viseu.jpg",
+      "title": "Rancho de viseu"
+    },
+    "empty": true
+  },
+  {
+    "slug": "salame-de-chocolate",
+    "name": "Salame de chocolate",
+    "category": "Sobremesas",
+    "description": "Ingredientes para 18 fatias.",
+    "keywords": [
+      "salame",
+      "chocolate",
+      "bolacha maria",
+      "sem forno"
+    ],
+    "yield": 18,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "180 g de manteiga",
+      "200 g de açúcar",
+      "150 g de chocolate de culinária em pó",
+      "1 ovo",
+      "200 g de bolacha Maria picada grosseiramente",
+      "Papel de alumínio",
+      "Papel vegetal ou papel de manteiga"
+    ],
+    "steps": [
+      "Numa tigela, coloque a manteiga e o açúcar. Bata até que fique um creme esbranquiçado.",
+      "Com uma colher, misture o ovo partido com o creme de manteiga e envolva bem o chocolate. Por fim, junte as bolachas e misture tudo.",
+      "Depois de tudo bem misturado, coloque o preparado sobre uma folha de papel vegetal ou de manteiga. Aconchegue bem com as mãos e faça um rolo.",
+      "Enrole o papel vegetal e aconchegue bem para que fique um rolo compacto. Guarde no frigorífico até que fique bem rijo.",
+      "Depois do salame consistente, retire-o do papel vegetal e embrulhe-o em papel de alumínio. Guarde no frigorífico até servir.",
+      "Sirva o salame cortado às fatias."
+    ],
+    "url": "",
+    "photo": {
+      "id": 36800567,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Chocolate_salami.jpg/960px-Chocolate_salami.jpg",
+      "creator": "Pete from Liverpool, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chocolate_salami.jpg",
+      "title": "Chocolate salami"
+    },
+    "empty": false
+  },
+  {
+    "slug": "sopa-de-peixe-a-moda-da-avo",
+    "name": "Sopa de Peixe à Moda da Avó",
+    "category": "Sopas",
+    "description": "",
+    "keywords": [
+
+    ],
+    "yield": 8,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "4 postas de peixe (pescada, pargo...)",
+      "4 cebolas médias",
+      "8 dentes de alho",
+      "3 tomates",
+      "1 pimento pequeno",
+      "1 molho de coentros",
+      "5 colheres de sopa de azeite",
+      "vinagre q.b.",
+      "pimenta q.b.",
+      "sal q.b.",
+      "cubos de pão frito"
+    ],
+    "steps": [
+      "Coze-se o peixe em água temperada com sal, pimenta, vinagre (muito pouco) e um raminho de coentros.",
+      "Retira-se o peixe, tira-se-lhe a pele e as espinhas e desfia-se.",
+      "Côa-se a água.",
+      "Num tacho faz-se um refogado com as cebolas picadas, os dentes de alho picados, o tomate (sem as sementes), o pimento, coentros, azeite, vinagre e pimenta.",
+      "Tritura-se o refogado com a varinha mágica e junta-se a água onde se cozeu o peixe.",
+      "Leva-se o caldo ao lume.",
+      "Quando ferver, junta-se o peixe desfiado e rectificam-se os temperos.",
+      "Serve-se, bem quente, com coentros finamente picados e cubionhos de pão fritos ou «croutons»."
+    ],
+    "url": "https://www.petiscos.com/receita/sopa-de-peixe-a-moda-da-avo/",
+    "photo": {
+      "id": 173049011,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/02025_0353_Fish_soup.jpg/960px-02025_0353_Fish_soup.jpg",
+      "creator": "Marsilar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:02025_0353_Fish_soup.jpg",
+      "title": "02025 0353 Fish soup"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tacos-mexicanos",
+    "name": "Tacos mexicanos",
+    "category": "Pratos principais",
+    "description": "Dificuldade elevada; picante. A fotografia do ecrã só mostra o 1.º passo: faltam a moldagem das tortilhas, o recheio e as receitas de guacamole e molho picante. Página original: \"Receita de Tacos mexicanos original\" (…-original-1592.html).",
+    "keywords": [
+      "tacos",
+      "mexicano",
+      "carne picada",
+      "picante"
+    ],
+    "yield": 4,
+    "prep": 0,
+    "cook": 0,
+    "total": 45,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Para a massa",
+      "2 chávenas de farinha de milho (tipo Milharina)",
+      "1 1/2 chávenas de água (360 ml)",
+      "1 colher de sopa de manteiga",
+      "1 colher de café de sal",
+      "## Para o recheio",
+      "1 pimento verde ou vermelho picado",
+      "350 g de carne de vaca moída (coxão mole ou alcatra)",
+      "2 tomates picados",
+      "1 cebola roxa picada",
+      "3/4 chávena de feijão preto ou mulatinho escorrido",
+      "1 colher de sopa de extrato de tomate",
+      "1 pitada de pimenta calabresa ou malagueta picada",
+      "1 pitada de sal",
+      "## Para acompanhar",
+      "Queijo cheddar ralado",
+      "Alface picada",
+      "Guacamole",
+      "Molho picante"
+    ],
+    "steps": [
+      "Prepare a massa de taco caseira (que também pode ser usada como massa de burrito): coloque a água, o sal e a manteiga numa panela e leve ao fogo. Quando ferver, adicione a farinha e misture muito bem com uma colher. Desligue o fogo quando a massa se soltar do fundo da panela."
+    ],
+    "url": "",
+    "photo": {
+      "id": 32052457,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/960px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg",
+      "creator": "Larry Miller",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+      "title": "001 Tacos de carnitas, carne asada y al pastor"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-amendoa",
+    "name": "Tarte de amêndoa",
+    "category": "Sobremesas",
+    "description": "Título impresso \"Tarte de Amendoa\". Por baixo do título há uma nota manuscrita (fotocopiada) quase ilegível, possivelmente um nome (\"Ana ..\"). Não indica temperatura nem tempos de forno.",
+    "keywords": [
+      "tarte",
+      "amêndoa",
+      "vaqueiro"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Tarteira"
+    ],
+    "ingredients": [
+      "## Massa",
+      "150 g de açúcar",
+      "100 g de vaqueiro",
+      "2 ovos",
+      "150 g de farinha",
+      "## Recheio (creme)",
+      "150 g de açúcar",
+      "100 g de vaqueiro",
+      "150 g de amêndoa (pelada)",
+      "1 dl de leite"
+    ],
+    "steps": [
+      "Amassa-se tudo até ficar boa para forrar a tarteira.",
+      "Vai ao forno a cozer em forma untada com manteiga.",
+      "O recheio vai ao lume a caramelizar ligeiramente.",
+      "Põe-se o recheio dentro da tarte e vai ao forno a cozer."
+    ],
+    "url": "",
+    "photo": {
+      "id": 100684277,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Almond_tart_16.jpg/960px-Almond_tart_16.jpg",
+      "creator": "Shisma",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Almond_tart_16.jpg",
+      "title": "Almond tart 16"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-amendoa-marco-costa",
+    "name": "Tarte de amêndoa (Marco Costa)",
+    "category": "Sobremesas",
+    "description": "Título impresso: \"TARTE DE AMENDOA DE MARCO COSTA\". O passo 6 (cobertura) é cortado no fim da página e continua noutra página (provavelmente no verso). Incompleta: continua noutra página: falta o resto do passo 6 (cobertura) e seguintes.",
+    "keywords": [
+      "tarte",
+      "amêndoa",
+      "farinha de amêndoa",
+      "cobertura"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 20,
+    "total": 20,
+    "tools": [
+      "Tarteira de fundo amovível"
+    ],
+    "ingredients": [
+      "175 g de açúcar",
+      "150 g de manteiga",
+      "2 ovos",
+      "50 ml de leite",
+      "1 colher de chá de fermento",
+      "100 g de farinha sem fermento",
+      "75 g de farinha de amêndoa",
+      "## Cobertura",
+      "150 g de açúcar",
+      "120 g de manteiga",
+      "75 g de leite",
+      "150 g de miolo de amêndoa (palitada e laminada)"
+    ],
+    "steps": [
+      "Bata a manteiga com o açúcar.",
+      "Adicione os ovos e mexa bem.",
+      "Adicione o leite e volte a mexer.",
+      "Por fim, adicione a farinha e o fermento.",
+      "Leve a cozer numa tarteira de fundo amovível previamente untada num forno aquecido a 180 °C durante +/- 20 minutos.",
+      "Para a cobertura, leve todos os ..."
+    ],
+    "url": "",
+    "photo": {
+      "id": 10271743,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cranberry%2C_Caramel%2C_Almond_Tarts_in_ramekins%2C_2007.jpg/960px-Cranberry%2C_Caramel%2C_Almond_Tarts_in_ramekins%2C_2007.jpg",
+      "creator": "marilyn cole",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cranberry,_Caramel,_Almond_Tarts_in_ramekins,_2007.jpg",
+      "title": "Cranberry, Caramel, Almond Tarts in ramekins, 2007"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-coco-ana-maria",
+    "name": "Tarte de coco (Ana Maria)",
+    "category": "Sobremesas",
+    "description": "Nome manuscrito sob o título, leitura provável \"Ana Maria\". O passo de amassar a massa não está escrito explicitamente (só os ingredientes e \"Repousa 20 minutos em sítio fresco\"). A \"Nota\" sobre untar a forma e estender a massa foi integrada nos passos. Ingredientes do recheio extraídos do texto do método; manteiga para untar vem da nota. Temperatura do forno não indicada.",
+    "keywords": [
+      "tarte",
+      "coco",
+      "ovos",
+      "massa quebrada"
+    ],
+    "yield": 1,
+    "prep": 20,
+    "cook": 40,
+    "total": 60,
+    "tools": [
+      "Rolo",
+      "Tarteira"
+    ],
+    "ingredients": [
+      "## Massa de forrar a tarte",
+      "125 g de farinha",
+      "75 g de manteiga",
+      "1 pitada de sal",
+      "Água suficiente (4 colheres de sopa de água)",
+      "## Recheio",
+      "350 g de açúcar",
+      "1 chávena de água",
+      "4 ovos inteiros",
+      "125 g de coco",
+      "Manteiga para untar a forma"
+    ],
+    "steps": [
+      "Massa de forrar a tarte: repousa 20 minutos em sítio fresco.",
+      "Recheio: levar ao lume num tacho 350 g de açúcar com 1 chávena de água e ferver 3 min. a fazer ponto de pérola.",
+      "Numa taça bate-se 4 ovos inteiros com 125 g de coco.",
+      "Junta-se as duas caldas, mas deixa-se arrefecer um pouco o açúcar em ponto para não cozer os ovos.",
+      "A forma da tarte é untada com manteiga e a massa de forrar é estendida com o rolo e corta-se à medida da tarteira.",
+      "Deita-se o recheio na forma e vai cozer durante 40 min."
+    ],
+    "url": "",
+    "photo": {
+      "id": 99359558,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/A_egg_tart_and_coconut_tart_in_Cafe_2.0.jpg/960px-A_egg_tart_and_coconut_tart_in_Cafe_2.0.jpg",
+      "creator": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_egg_tart_and_coconut_tart_in_Cafe_2.0.jpg",
+      "title": "A egg tart and coconut tart in Cafe 2.0"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-maca-ana-maria",
+    "name": "Tarte de maçã (Ana Maria)",
+    "category": "Sobremesas",
+    "description": "Impresso \"Repousa 2 minutos\" (na Tarte de coco da mesma autora são 20 minutos; possível gralha). Ingredientes da cobertura e geleia extraídos do método. O modo de preparar o creme de recheio (leite, ovos, açúcar, farinha) não está descrito. Tempo/temperatura de forno não indicados.",
+    "keywords": [
+      "tarte",
+      "maçã",
+      "creme",
+      "massa quebrada",
+      "geleia"
+    ],
+    "yield": 1,
+    "prep": 2,
+    "cook": 0,
+    "total": 2,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "## Massa de forrar a tarte",
+      "125 g de farinha",
+      "75 g de manteiga",
+      "1 pitada de sal",
+      "Água suficiente (4 colheres de sopa de água)",
+      "## Recheio",
+      "3 boas maçãs",
+      "0,5 l de leite",
+      "2 ovos",
+      "150 g de açúcar",
+      "3 colheres de sopa de farinha",
+      "## Cobertura da tarte",
+      "3 gemas",
+      "2 colheres de açúcar",
+      "4 colheres de leite",
+      "Geleia para pincelar"
+    ],
+    "steps": [
+      "Massa: juntar a farinha, a manteiga, o sal e a água suficiente (4 colheres de sopa). A massa não fica pegajosa. Repousa 2 minutos em sítio fresco.",
+      "Forra-se a forma com a massa e coloca-se o recheio.",
+      "Põe-se as maçãs por cima (descascadas e cortadas em lâminas); coloca-se por cima a cobertura.",
+      "Cobertura: numa chávena mistura-se 3 gemas com 2 colheres de açúcar e as 4 colheres de leite e deita-se sobre as maçãs.",
+      "Vai ao forno.",
+      "Por fim pincela-se a tarte com geleia."
+    ],
+    "url": "",
+    "photo": {
+      "id": 88494704,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Apple_cake_with_vanilla_ice_cream_2.jpg/960px-Apple_cake_with_vanilla_ice_cream_2.jpg",
+      "creator": "W.carter",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
+      "title": "Apple cake with vanilla ice cream 2"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-natas",
+    "name": "Tarte de natas",
+    "category": "Sobremesas",
+    "description": "ATENÇÃO: o modo de preparação impresso é idêntico ao do \"Pudim ovos\" (fala de leite, pudim mandarim e caramelo, que não estão nos ingredientes, e não usa a massa folhada nem as natas) — provável erro de cópia na folha original; o método verdadeiro da tarte de natas não está na página. \"1 bem.\" interpretado como \"1 embalagem\". Incompleta: modo de preparação não corresponde aos ingredientes (copiado do Pudim ovos).",
+    "keywords": [
+      "tarte",
+      "natas",
+      "massa folhada",
+      "ovos"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 3,
+    "total": 3,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 embalagem de massa folhada",
+      "2 pacotes de natas",
+      "8 ovos",
+      "10 colheres de açúcar"
+    ],
+    "steps": [
+      "Separam-se as gemas das claras.",
+      "Misturam-se as gemas com o açúcar, acrescenta-se o leite com o pudim mandarim desfeito num pouco de leite.",
+      "Leva-se tudo ao lume a cozer (ferver mais ou menos 3 min), retira-se do lume.",
+      "Juntam-se as claras em castelo.",
+      "Vão ao frigorífico numa forma de bolo forrada com caramelo."
+    ],
+    "url": "",
+    "photo": {
+      "id": 10309868,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Custard_tart_topped_with_a_slice_of_lime_at_Aurore-Capucine.jpg/960px-Custard_tart_topped_with_a_slice_of_lime_at_Aurore-Capucine.jpg",
+      "creator": "Neil Conway",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Custard_tart_topped_with_a_slice_of_lime_at_Aurore-Capucine.jpg",
+      "title": "Custard tart topped with a slice of lime at Aurore-Capucine"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-natas-quente",
+    "name": "Tarte de natas (quente)",
+    "category": "Sobremesas",
+    "description": "Tempo de forno não indicado. Canela mencionada só na preparação. Número manuscrito '67' (página).",
+    "keywords": [
+      "tarte",
+      "natas",
+      "massa folhada",
+      "canela"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Batedeira",
+      "Tarteira"
+    ],
+    "ingredients": [
+      "1 placa de massa folhada ou massa areada",
+      "2 pacotes de natas",
+      "8 ovos",
+      "1 chávena de açúcar",
+      "opção: raspa de laranja ou limão",
+      "canela para polvilhar (opcional)"
+    ],
+    "steps": [
+      "Forre a tarteira com a massa folhada.",
+      "Misture todos os ingredientes com a batedeira. Deite a mistura na tarteira previamente preparada.",
+      "Leve a forno quente (200 °C) deixe cozer.",
+      "Quando retirar do forno pode polvilhar com canela.",
+      "Está pronto a comer"
+    ],
+    "url": "",
+    "photo": {
+      "id": 2263172,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aunt_Betty%27s_Coconut_Custard_Pie_%281_April_2004%29.jpg/960px-Aunt_Betty%27s_Coconut_Custard_Pie_%281_April_2004%29.jpg",
+      "creator": "rochelle hartman",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aunt_Betty%27s_Coconut_Custard_Pie_(1_April_2004).jpg",
+      "title": "Aunt Betty's Coconut Custard Pie (1 April 2004)"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-requeijao-com-massa-quebrada",
+    "name": "Tarte de requeijão com massa quebrada",
+    "category": "Sobremesas",
+    "description": "Versão com massa quebrada (há outra 'Tarte de requeijão' diferente em 1797176992157.jpg). Marcas manuscritas 'tt' junto ao título e número '66' (página). Inclui fotografia da tarte.",
+    "keywords": [
+      "tarte",
+      "requeijão",
+      "limão",
+      "massa quebrada"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 30,
+    "total": 30,
+    "tools": [
+      "Tarteira de fundo amovível"
+    ],
+    "ingredients": [
+      "1 rolo de massa quebrada de compra",
+      "500 g de requeijão",
+      "6 ovos",
+      "150 g de açúcar",
+      "Raspa e sumo de 1 limão",
+      "100 g de manteiga derretida",
+      "1 colher de sopa de farinha maisena"
+    ],
+    "steps": [
+      "Forre uma tarteira de fundo amovível com a massa quebrada e pique o fundo da massa com um garfo.",
+      "Esmague o requeijão até ficar tipo uma pasta. Ligue o forno a 180° C.",
+      "Numa tigela, bata as gemas com o açúcar até ficar uma mistura fofa, junte a raspa e o sumo do limão e a manteiga e mexa.",
+      "Adicione depois a farinha maisena, mexa bem, junte o requeijão e misture.",
+      "Por último, bata as claras em castelo e envolva-as delicadamente na mistura.",
+      "Deite na forma e leve ao forno durante 30 minutos.",
+      "Depois retire, deixe arrefecer, desenforme e sirva a tarte decorada a gosto."
+    ],
+    "url": "",
+    "photo": {
+      "id": 10225894,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Italian_style_cheesecake.jpg/960px-Italian_style_cheesecake.jpg",
+      "creator": "stu_spivack",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Italian_style_cheesecake.jpg",
+      "title": "Italian style cheesecake"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tarte-de-requeijao-sem-massa",
+    "name": "Tarte de requeijão (sem massa)",
+    "category": "Sobremesas",
+    "description": "A página termina em \"Unta-se a tarteira com manteiga e farinha\"; não indica tempo nem temperatura de forno. Manteiga e farinha para untar acrescentadas a partir do método. Incompleta: falta o passo de cozedura (tempo/temperatura de forno não indicados).",
+    "keywords": [
+      "tarte",
+      "requeijão",
+      "queijo"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+      "Tarteira"
+    ],
+    "ingredients": [
+      "1 requeijão",
+      "5 ovos",
+      "100 g de farinha",
+      "250 g de açúcar",
+      "1 colher de manteiga",
+      "Manteiga e farinha para untar a tarteira"
+    ],
+    "steps": [
+      "Desfaz-se o requeijão.",
+      "Juntam-se os ovos, 1 a 1, o açúcar, a farinha e a manteiga. Mexe-se tudo.",
+      "Unta-se a tarteira com manteiga e farinha."
+    ],
+    "url": "",
+    "photo": {
+      "id": 117992934,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Souffl%C3%A9-style_cheesecake_001.jpg/960px-Souffl%C3%A9-style_cheesecake_001.jpg",
+      "creator": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Souffl%C3%A9-style_cheesecake_001.jpg",
+      "title": "Soufflé-style cheesecake 001"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tigelada",
+    "name": "Tigelada",
+    "category": "Sobremesas",
+    "description": "Receita muito resumida: não indica temperatura nem tempo de forno. O algarismo dos ovos está parcialmente desfeito na impressão, lê-se provavelmente '5'. Manteiga para untar a forma (mencionada só na preparação). Parêntese manuscrito na margem.",
+    "keywords": [
+      "tigelada",
+      "ovos",
+      "leite",
+      "canela",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "5 ovos",
+      "meio litro de leite",
+      "200 g de açúcar",
+      "5 colheres de sopa de farinha mal cheias",
+      "raspa de limão",
+      "1 colher de chá de canela"
+    ],
+    "steps": [
+      "O leite deita-se em último lugar.",
+      "Vai a cozer numa forma untada de manteiga."
+    ],
+    "url": "",
+    "photo": {
+      "id": 190114095,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tigelada_de_P%C3%A1scoa.jpg/960px-Tigelada_de_P%C3%A1scoa.jpg",
+      "creator": "Luís Tinoco Azevedo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tigelada_de_P%C3%A1scoa.jpg",
+      "title": "Tigelada de Páscoa"
+    },
+    "empty": false
+  },
+  {
+    "slug": "torta-de-laranja",
+    "name": "Torta de laranja",
+    "category": "Bolos",
+    "description": "Só aparecem os ingredientes; não há modo de preparação nesta folha. 'sumo' reconstruído (a primeira letra está escondida por uma marca manuscrita). Incompleta: só ingredientes; falta o modo de preparação (pode estar noutra página).",
+    "keywords": [
+      "torta",
+      "laranja",
+      "ovos"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "8 ovos",
+      "350 g de açúcar",
+      "1 colher de chá de farinha",
+      "sumo e raspa de 1 laranja",
+      "80 g de manteiga derretida"
+    ],
+    "steps": [
+
+    ],
+    "url": "",
+    "photo": {
+      "id": 42556320,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Making_roll_cake_6.jpg/960px-Making_roll_cake_6.jpg",
+      "creator": "Roozitaa",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Making_roll_cake_6.jpg",
+      "title": "Making roll cake 6"
+    },
+    "empty": false
+  },
+  {
+    "slug": "torta-de-laranja-marco",
+    "name": "Torta de laranja (Marco)",
+    "category": "Bolos",
+    "description": "Título impresso: \"Torta de Laranja -do Marco\". Os ingredientes indicam manteiga derretida mas o passo 4 diz margarina derretida. \"Açúcar para polvilhar\" acrescentado a partir do passo 7. A última palavra (\"enrolar\") está parcialmente cortada/desbotada.",
+    "keywords": [
+      "torta",
+      "laranja",
+      "enrolada",
+      "ovos"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 25,
+    "total": 25,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "500 g de açúcar",
+      "50 g de farinha",
+      "10 g de fermento em pó",
+      "1 laranja grande (raspas e sumo)",
+      "15 g de manteiga derretida",
+      "10 ovos",
+      "Açúcar para polvilhar"
+    ],
+    "steps": [
+      "Misturar o açúcar, a farinha e o fermento em pó.",
+      "Juntar raspas e sumo de laranja.",
+      "Adicionar os ovos e misturar bem.",
+      "Antes de colocar no forno, juntar a margarina derretida.",
+      "Untar uma forma e colocar o papel vegetal (também untado).",
+      "Colocar no forno e deixar cozer durante aproximadamente 25 minutos (numa temperatura de 225 graus).",
+      "Retirar do forno, colocar açúcar por cima e enrolar."
+    ],
+    "url": "",
+    "photo": {
+      "id": 100186973,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Swiss_roll_001.jpg/960px-Swiss_roll_001.jpg",
+      "creator": "Jeuwre",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Swiss_roll_001.jpg",
+      "title": "Swiss roll 001"
+    },
+    "empty": false
+  },
+  {
+    "slug": "tortilhas-mexicanas-recheadas-com-carne",
+    "name": "Tortilhas mexicanas recheadas com carne",
+    "category": "Pratos principais",
+    "description": "Dificuldade: fácil. A fotografia do ecrã só mostra os 3 primeiros passos (falta a montagem das tortilhas com o queijo creme, a alface e o tomate); o resto está na página de origem.",
+    "keywords": [
+      "tortilhas",
+      "mexicano",
+      "carne picada",
+      "feijão"
+    ],
+    "yield": 5,
+    "prep": 0,
+    "cook": 0,
+    "total": 50,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "5 tortilhas mexicanas",
+      "400 g de carne picada",
+      "1 cebola",
+      "2 dentes de alho",
+      "4 colheres de sopa de azeite",
+      "1 lata de tomate pelado",
+      "1 malagueta (facultativo)",
+      "1 frasco de feijão manteiga",
+      "1 raminho de coentros picados",
+      "1 embalagem de queijo creme com ervas",
+      "5 folhas de alface",
+      "2 tomates maduros",
+      "Sal e pimenta q.b."
+    ],
+    "steps": [
+      "Descasque a cebola e os alhos e pique tudo.",
+      "Leve ao lume um tacho com o azeite, deixe aquecer, junte a carne e mexa até ficar solta. Deixe-a cozinhar até que todo o líquido evapore. Junte a cebola e o alho picado, mexa e deixe cozinhar até a cebola ficar macia.",
+      "Junte o tomate pelado picado, misture e deixe cozinhar até ficar sem líquido. Junte o feijão escorrido e misture. Junte a malagueta cortada em tiras finas sem as pevides e os coentros picados, misture, verifique o sal e deixe cozinhar até ficar bem cremoso."
+    ],
+    "url": "https://chefermida.com/tortilhas-mexicanas-recheadas-com-carne/",
+    "photo": {
+      "id": 87367381,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Burrito_al_pastor_-_Bacalar_QR.jpg/960px-Burrito_al_pastor_-_Bacalar_QR.jpg",
+      "creator": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Burrito_al_pastor_-_Bacalar_QR.jpg",
+      "title": "Burrito al pastor - Bacalar QR"
+    },
+    "empty": false
+  },
+  {
+    "slug": "velhoses",
+    "name": "Velhoses",
+    "category": "Sobremesas",
+    "description": "A linha \"0,5 kg farinha\" foi acrescentada à mão (a lápis) na lista impressa. A receita impressa só diz \"Amassar tudo.\"; não indica cozedura das cenouras, fritura nem quantidades de aguardente/limão. Incompleta: faltam os passos após \"Amassar tudo\" (cozer cenouras, fritar, etc. não descritos).",
+    "keywords": [
+      "velhoses",
+      "cenoura",
+      "fritos",
+      "natal",
+      "aguardente",
+      "limão"
+    ],
+    "yield": 1,
+    "prep": 0,
+    "cook": 0,
+    "total": 0,
+    "tools": [
+
+    ],
+    "ingredients": [
+      "1 kg de cenouras",
+      "1 colher de sopa de fermento",
+      "3 ovos",
+      "100 g de açúcar",
+      "0,5 kg de farinha",
+      "Raspa e sumo de limão",
+      "Aguardente"
+    ],
+    "steps": [
+      "Amassar tudo."
+    ],
+    "url": "",
+    "photo": {
+      "id": 148151258,
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Filh%C3%B3s.jpg/960px-Filh%C3%B3s.jpg",
+      "creator": "Catmatias",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Filh%C3%B3s.jpg",
+      "title": "Filhós"
+    },
+    "empty": false
+  }
+]

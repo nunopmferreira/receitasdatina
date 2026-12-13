@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receitas da Tina</title>
+  <meta name="description" content="Receitas da Tina">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍰</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="side" id="side">
+    <a class="brand" href="#/"><span aria-hidden="true">🍰</span> Receitas da Tina</a>
+    <label class="search">
+      <span class="visually-hidden">Procurar receitas</span>
+      <input id="search" type="search" placeholder="Procurar receita ou ingrediente…" autocomplete="off">
+    </label>
+    <nav aria-label="Categorias">
+      <h2 class="side-title">Categorias</h2>
+      <ul id="cats" class="cats"></ul>
+    </nav>
+    <p class="side-foot">Fotos ilustrativas da <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (licenças livres, créditos em cada receita).</p>
+  </aside>
+  <div class="topbar">
+    <button id="menu-btn" type="button" aria-controls="side">☰ Categorias</button>
+    <a class="brand" href="#/">🍰 Receitas da Tina</a>
+  </div>
+  <main id="main" class="main" tabindex="-1">
+    <p class="muted">A carregar…</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
